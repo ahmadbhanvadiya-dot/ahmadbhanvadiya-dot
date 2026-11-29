@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Freshlify</title><desc id="d">A barcode is scanned, the expiry date is read with on-device OCR and the item joins an inventory list.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#13141f"/><stop offset=".55" stop-color="#1a1b27"/><stop offset="1" stop-color="#172038"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="50%" cy="0%" r="75%">
+    <stop offset="0" stop-color="#70a5fd" stop-opacity=".20"/><stop offset="1" stop-color="#70a5fd" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a2e45"/></pattern>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#bg)" stroke="#2a2e45" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#dots)" opacity=".55"/>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#halo)"/>
+
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="60" y="100" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="17" font-weight="500" fill="#7dcfff" text-anchor="start" letter-spacing="2.5" >05  ·  FLUTTER  ·  IN PROGRESS</text></g>
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="58" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" fill="#e3e8ff" text-anchor="start" letter-spacing="-1" >Freshlify</text></g>
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.25s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="60" y="218" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#a9b1d6" text-anchor="start" letter-spacing="0" >Know what's in your kitchen</text><text x="60" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#a9b1d6" text-anchor="start" letter-spacing="0" >before it expires.</text></g>
+<circle cx="72" cy="321" r="6" fill="#787c99"/>
+<text x="92" y="327" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="18" font-weight="500" fill="#787c99" text-anchor="start" letter-spacing="0" >source  ·  github.com/ahmadbhanvadiya-dot</text>
+<rect x="620" y="44" width="520" height="312" rx="14" fill="#13141f" stroke="#2a2e45" stroke-width="1.5"/>
+<text x="644" y="78" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="500" fill="#787c99" text-anchor="start" letter-spacing="1.5" >scan  →  read  →  track</text>
+<rect x="648" y="96" width="136" height="232" rx="22" fill="#1a1b27" stroke="#3b4261" stroke-width="1.5"/>
+<rect x="694" y="106" width="44" height="5" rx="2.5" fill="#3b4261"/>
+<rect x="665.0" y="166" width="7.2" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="678.6" y="166" width="4.8" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="689.8" y="166" width="7.2" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="705.8" y="166" width="2.4" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="714.6" y="166" width="7.2" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="728.2" y="166" width="4.8" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="744.2" y="166" width="2.4" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="755.4" y="166" width="2.4" height="90" rx="0.6" fill="#c0caf5" opacity=".9"/>
+<rect x="662" y="210" width="108" height="2.5" rx="1" fill="#7dcfff" filter="url(#glow)"><animate attributeName="y" values="162;258;162" dur="2.6s" repeatCount="indefinite"/></rect>
+<path d="M784,212 H800 M800,140 V284 M800,140 H820 M800,284 H820" fill="none" stroke="#2f3a5c" stroke-width="2"/>
+<circle r="4.5" fill="#7dcfff" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.6s" begin="0.3s" repeatCount="indefinite"/><animateMotion path="M784,212 H800 V140 H820" dur="2.6s" begin="0.3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.35 1"/></circle>
+<circle r="4.5" fill="#7dcfff" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.6s" begin="1.6s" repeatCount="indefinite"/><animateMotion path="M784,212 H800 V284 H820" dur="2.6s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.35 1"/></circle>
+<rect x="820" y="92" width="300" height="96" rx="12" fill="#1a1b27" stroke="#3b4261" stroke-width="1.5"/>
+<text x="842" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="500" fill="#787c99" text-anchor="start" letter-spacing="2" >BEST BEFORE</text>
+<text x="926" y="166" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="30" font-weight="600" fill="#e3e8ff" text-anchor="middle" letter-spacing="0" >12/03/27</text>
+<g fill="none" stroke="#38bdae" stroke-width="2.5" stroke-linecap="round"><path d="M838,146 v-10 h10"/><path d="M1004,136 h10 v10"/><path d="M838,166 v10 h10"/><path d="M1004,176 h10 v-10"/><animate attributeName="stroke-opacity" values="0;0;1;1;0" keyTimes="0;.3;.4;.9;1" dur="2.6s" repeatCount="indefinite"/></g>
+<rect x="820" y="206" width="300" height="36" rx="9" fill="#1a1b27" stroke="#2a2e45" stroke-width="1.2"/>
+<text x="838" y="229" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#c0caf5" text-anchor="start" letter-spacing="0" >Milk</text>
+<rect x="1030" y="214" width="76" height="20" rx="10" fill="#38bdae" fill-opacity=".16"/>
+<text x="1068" y="228.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" font-weight="600" fill="#38bdae" text-anchor="middle" letter-spacing="0" >3 days</text>
+<rect x="820" y="250" width="300" height="36" rx="9" fill="#1a1b27" stroke="#2a2e45" stroke-width="1.2"/>
+<text x="838" y="273" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#c0caf5" text-anchor="start" letter-spacing="0" >Yogurt</text>
+<rect x="1030" y="258" width="76" height="20" rx="10" fill="#38bdae" fill-opacity=".16"/>
+<text x="1068" y="272.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" font-weight="600" fill="#38bdae" text-anchor="middle" letter-spacing="0" >6 days</text>
+<rect x="820" y="294" width="300" height="36" rx="9" fill="#1a1b27" stroke="#2a2e45" stroke-width="1.2"/>
+<text x="838" y="317" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#c0caf5" text-anchor="start" letter-spacing="0" >Bread</text>
+<rect x="1030" y="302" width="76" height="20" rx="10" fill="#e0af68" fill-opacity=".16"/>
+<text x="1068" y="316.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" font-weight="600" fill="#e0af68" text-anchor="middle" letter-spacing="0" >1 day</text>
+
+</svg>

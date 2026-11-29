@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Vitl</title><desc id="d">A prescription is scanned and the Gemini API turns it into structured medicine name, dosage and timing fields.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#13141f"/><stop offset=".55" stop-color="#1a1b27"/><stop offset="1" stop-color="#172038"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="50%" cy="0%" r="75%">
+    <stop offset="0" stop-color="#70a5fd" stop-opacity=".20"/><stop offset="1" stop-color="#70a5fd" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a2e45"/></pattern>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#bg)" stroke="#2a2e45" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#dots)" opacity=".55"/>
+<rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#halo)"/>
+
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="60" y="100" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="17" font-weight="500" fill="#7dcfff" text-anchor="start" letter-spacing="2.5" >04  ·  HEALTH  ·  QR PROFILE</text></g>
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="58" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" fill="#e3e8ff" text-anchor="start" letter-spacing="-1" >Vitl</text></g>
+<g><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.25s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.8s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/><text x="60" y="218" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#a9b1d6" text-anchor="start" letter-spacing="0" >Your medical profile,</text><text x="60" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#a9b1d6" text-anchor="start" letter-spacing="0" >one QR scan away.</text></g>
+<circle cx="72" cy="321" r="6" fill="none" stroke="#38bdae" stroke-width="2"><animate attributeName="r" values="6;14" dur="2.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="72" cy="321" r="6" fill="#38bdae"/>
+<text x="92" y="327" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="18" font-weight="500" fill="#38bdae" text-anchor="start" letter-spacing="0" >live  ·  vitl-delta.vercel.app</text>
+<rect x="620" y="44" width="520" height="312" rx="14" fill="#13141f" stroke="#2a2e45" stroke-width="1.5"/>
+<text x="644" y="78" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="500" fill="#787c99" text-anchor="start" letter-spacing="1.5" >prescription reader</text>
+<rect x="644" y="104" width="112" height="196" rx="10" fill="#1a1b27" stroke="#3b4261" stroke-width="1.5"/>
+<text x="660" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#70a5fd" text-anchor="start" letter-spacing="0" >Rx</text>
+<rect x="660" y="156" width="80" height="6" rx="3" fill="#3b4261"/>
+<rect x="660" y="176" width="64" height="6" rx="3" fill="#3b4261"/>
+<rect x="660" y="196" width="76" height="6" rx="3" fill="#3b4261"/>
+<rect x="660" y="216" width="52" height="6" rx="3" fill="#3b4261"/>
+<rect x="660" y="236" width="70" height="6" rx="3" fill="#3b4261"/>
+<rect x="660" y="256" width="58" height="6" rx="3" fill="#3b4261"/>
+<rect x="648" y="110" width="104" height="3" rx="1.5" fill="#7dcfff" filter="url(#glow)"><animate attributeName="y" values="112;290;112" dur="3.2s" repeatCount="indefinite"/></rect>
+<path d="M756,202 H790" fill="none" stroke="#2f3a5c" stroke-width="2"/>
+<path d="M922,202 H950" fill="none" stroke="#2f3a5c" stroke-width="2"/>
+<circle r="4.5" fill="#7dcfff" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.2s" begin="0s" repeatCount="indefinite"/><animateMotion path="M756,202 L950,202" dur="3.2s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.35 1"/></circle>
+<rect x="790" y="166" width="132" height="72" rx="10" fill="#1b2540" stroke="#70a5fd" stroke-width="1.5"/>
+<text x="856.0" y="197.2" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="500" fill="#e3e8ff" text-anchor="middle" letter-spacing="0" >Gemini</text>
+<text x="856.0" y="217.2" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="500" fill="#e3e8ff" text-anchor="middle" letter-spacing="0" >2.5 Flash</text>
+<rect x="950" y="96" width="170" height="212" rx="10" fill="#1a1b27" stroke="#3b4261" stroke-width="1.5"/>
+<text x="966" y="134" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="500" fill="#c0caf5" text-anchor="start" letter-spacing="0" >[ {</text>
+<g><text x="980" y="170" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="500" fill="#7dcfff" text-anchor="start" letter-spacing="0" >"medicine_name"</text><animate attributeName="opacity" values=".55;.55;1;1;.55" keyTimes="0;0.25;0.3;0.9;1" dur="3.2s" repeatCount="indefinite"/></g>
+<g><text x="980" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="500" fill="#7dcfff" text-anchor="start" letter-spacing="0" >"dosage"</text><animate attributeName="opacity" values=".55;.55;1;1;.55" keyTimes="0;0.317;0.367;0.9;1" dur="3.2s" repeatCount="indefinite"/></g>
+<g><text x="980" y="242" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="500" fill="#7dcfff" text-anchor="start" letter-spacing="0" >"timing"</text><animate attributeName="opacity" values=".55;.55;1;1;.55" keyTimes="0;0.383;0.433;0.9;1" dur="3.2s" repeatCount="indefinite"/></g>
+<text x="966" y="278" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="500" fill="#c0caf5" text-anchor="start" letter-spacing="0" >} ]</text>
+
+</svg>
