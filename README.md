@@ -1,21 +1,15 @@
- <div align="center">
+<div align="center">
 
-<a href="https://github.com/ahmadbhanvadiya-dot">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050510,35:10102B,70:003B49,100:00E5FF&text=AHMAD%20BHANVADIA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=LESS%20TALK%20%E2%80%A2%20MORE%20BUILDS&descSize=15&descAlignY=58&animation=fadeIn&stroke=00E5FF&strokeWidth=1" width="100%" />
-</a>
+<img src="./assets/cyberpunk-header.svg" width="100%" alt="Ahmad Bhanvadia — Less Talk, More Builds" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=INITIALIZING+DEVELOPER+PROFILE...;COMPUTER+SCIENCE+STUDENT;BUILDING+REAL-WORLD+SOFTWARE;EXPLORING+AI+%2F+FULL+STACK+%2F+AUTOMATION;SYSTEM+STATUS%3A+ALWAYS+BUILDING" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&width=720&lines=COMPUTER+SCIENCE+STUDENT;BUILDING+REAL-WORLD+SOFTWARE;FULL-STACK+%2F+AI+%2F+AUTOMATION;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Animated developer introduction" />
 
-<br/>
+<a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=050711" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/LINKEDIN-8B5CFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/GITHUB-151525?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub"/></a>
 
-<a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=000000" /></a>
-<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/LINKEDIN-7B2CFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ahmadbhanvadiya-dot&style=for-the-badge&color=00E5FF&label=PROFILE+VISITORS" />
-<img src="https://img.shields.io/github/followers/ahmadbhanvadiya-dot?style=for-the-badge&color=7B2CFF&label=FOLLOWERS" />
+<img src="https://komarev.com/ghpvc/?username=ahmadbhanvadiya-dot&style=flat-square&color=00E5FF&label=PROFILE+SCANS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/ahmadbhanvadiya-dot?style=flat-square&color=8B5CFF&label=FOLLOWERS" alt="Followers"/>
 
 </div>
 
@@ -23,30 +17,31 @@
 
 <div align="center">
 
-### `// SYSTEM BOOT SEQUENCE`
+## `00 // BOOT SEQUENCE`
 
 </div>
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│                 N E O N   P R O T O C O L                    │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│   USER       : AHMAD BHANVADIA                               │
-│   CLASS      : COMPUTER SCIENCE STUDENT                      │
-│   ROLE       : DEVELOPER / BUILDER                            │
-│   MINDSET    : LEARN BY BUILDING                              │
-│                                                              │
-│   CURRENT OP : SMARTCOMMUTE AI                                │
-│   INTERESTS  : FULL-STACK / AI / AUTOMATION / 3D             │
-│   DIRECTIVE  : LESS TALK, MORE BUILDS                         │
-│                                                              │
-│   STATUS     : ● ONLINE                                       │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────┐
+│  NEON PROTOCOL                                      v.01  │
+├──────────────────────────────────────────────────────────┤
+│  USER       : AHMAD BHANVADIA                             │
+│  CLASS      : COMPUTER SCIENCE STUDENT                    │
+│  ROLE       : DEVELOPER / BUILDER                         │
+│  MINDSET    : LEARN BY BUILDING                           │
+│  CURRENT OP : SMARTCOMMUTE AI                             │
+│  INTERESTS  : FULL-STACK / AI / AUTOMATION / 3D           │
+│  STATUS     : ● ONLINE                                    │
+└──────────────────────────────────────────────────────────┘
 ```
 
-> Building things that solve actual problems. Experimenting with technology, breaking things, fixing them, and learning through the process.
+Building things that solve actual problems. Experimenting with technology, breaking things, fixing them, and learning through the process.
+
+<div align="center">
+
+[ `01 / STACK` ](#01--technology-arsenal) · [ `02 / PROJECTS` ](#02--project-archive) · [ `03 / TELEMETRY` ](#03--github-telemetry) · [ `04 / CONTACT` ](#04--establish-connection)
+
+</div>
 
 ---
 
@@ -54,25 +49,21 @@
 
 ## `01 // TECHNOLOGY ARSENAL`
 
-<sub>TOOLS INSTALLED · SKILLS IN PROGRESS · ALWAYS EXPANDING</sub>
-
-<br/>
-
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,dart,c,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,dart,c,html,css&theme=dark" alt="Python, TypeScript, JavaScript, Dart, C, HTML, CSS"/>
 
 **FRONTEND & MOBILE**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter&theme=dark" alt="React, Next.js, Tailwind, Three.js, Flutter"/>
 
 **BACKEND & DATABASE**
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,postgres,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,postgres,sqlite&theme=dark" alt="Node.js, FastAPI, Supabase, PostgreSQL, SQLite"/>
 
 **DEVELOPER TOOLS**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,cloudflare,netlify&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,cloudflare,netlify&theme=dark" alt="Git, GitHub, VS Code, Vite, Vercel, Cloudflare, Netlify"/>
 
 </div>
 
@@ -80,9 +71,9 @@
 
 <div align="center">
 
-## `02 // CLASSIFIED PROJECT ARCHIVE`
+## `02 // PROJECT ARCHIVE`
 
-<sub>SELECT A PROJECT TO ACCESS ITS DEPLOYMENT OR SOURCE CODE</sub>
+<sub>SELECT A PROJECT TO OPEN ITS LIVE SYSTEM OR SOURCE REPOSITORY</sub>
 
 </div>
 
@@ -92,7 +83,7 @@
 
 ### [NARCOLENS](https://narcolens.vercel.app/)
 
-<img src="./assets/narcolens.svg" width="100%" />
+<img src="./assets/narcolens-panel.svg" width="100%" alt="NarcoLens project panel"/>
 
 **FIELD TESTING · DIGITAL VERIFICATION**
 
@@ -107,7 +98,7 @@ AI-assisted field drug testing companion with image analysis, colour-card compar
 
 ### [SMARTCOMMUTE AI](https://smartcommute-web-three.vercel.app/)
 
-<img src="./assets/smartcommute.svg" width="100%" />
+<img src="./assets/smartcommute-panel.svg" width="100%" alt="SmartCommute AI project panel"/>
 
 **PUBLIC TRANSPORT · ROUTE INTELLIGENCE**
 
@@ -124,7 +115,7 @@ Transit-focused project exploring route discovery, GTFS data, and smarter public
 
 ### [AETHER](https://ahmadbhanvadiya-dot.github.io/aether/)
 
-<img src="./assets/aether.svg" width="100%" />
+<img src="./assets/aether-panel.svg" width="100%" alt="AETHER project panel"/>
 
 **3D WEB · IMMERSIVE EXPLORATION**
 
@@ -139,7 +130,7 @@ An experimental 3D universe built around visual discovery, exploration, and inte
 
 ### [VITL](https://vitl-delta.vercel.app/)
 
-<img src="./assets/vitl.svg" width="100%" />
+<img src="./assets/vitl-panel.svg" width="100%" alt="VITL project panel"/>
 
 **EMERGENCY IDENTITY · HEALTH TECH**
 
@@ -154,12 +145,10 @@ An emergency identity system designed to make essential information accessible w
 </table>
 
 <details>
-<summary><b>＋ ACCESS SECONDARY PROJECT DATABASE</b></summary>
-
-<br/>
+<summary><b>＋ OPEN SECONDARY PROJECT DATABASE</b></summary>
 
 | PROJECT | ACCESS |
-|:---|:---|
+|:--|:--|
 | Freshlify | [SOURCE ↗](https://github.com/ahmadbhanvadiya-dot/freshlifyv3) |
 | Code Atlas | [LIVE DEMO ↗](https://code-atlas-delta.vercel.app) |
 | ForeSight | [LIVE DEMO ↗](https://spih-133.vercel.app) |
@@ -176,46 +165,27 @@ An emergency identity system designed to make essential information accessible w
 
 ## `03 // GITHUB TELEMETRY`
 
-<sub>LIVE PROFILE METRICS · CONTRIBUTION DATA</sub>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadbhanvadiya-dot&theme=github_dark" alt="GitHub statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadbhanvadiya-dot&theme=github_dark" alt="Languages by repository"/>
 
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadbhanvadiya-dot&theme=github_dark" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadbhanvadiya-dot&theme=github_dark" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=ahmadbhanvadiya-dot&theme=transparent&hide_border=true&ring=00E5FF&fire=7B2CFF&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
-
-<br/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadbhanvadiya-dot&theme=github_dark" />
+<img width="75%" src="https://streak-stats.demolab.com?user=ahmadbhanvadiya-dot&theme=transparent&hide_border=true&ring=00E5FF&fire=8B5CFF&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak"/>
 
 </div>
+
+<details>
+<summary><b>⌁ OPEN CONTRIBUTION MATRIX</b></summary>
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=070b16&color=00e5ff&line=8b5cff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+</div>
+
+</details>
 
 ---
 
 <div align="center">
 
-## `04 // CONTRIBUTION MATRIX`
-
-<sub>EVERY COMMIT LEAVES A TRACE</sub>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake.svg" />
-  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-dark.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-## `05 // CURRENT EXPLORATION`
+## `04 // CURRENT EXPLORATION`
 
 </div>
 
@@ -231,9 +201,7 @@ operating_principle: "Learn. Build. Break. Improve. Repeat."
 ```
 
 <details>
-<summary><b>⌘ VIEW DEVELOPER DIRECTIVE</b></summary>
-
-<br/>
+<summary><b>⌘ READ DEVELOPER DIRECTIVE</b></summary>
 
 ```text
 I don't want to just learn how technology works.
@@ -253,21 +221,13 @@ The goal is to become one through building.
 
 <div align="center">
 
-## `06 // ESTABLISH CONNECTION`
+## `05 // ESTABLISH CONNECTION`
 
-<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black" />
-</a>
-<a href="https://github.com/ahmadbhanvadiya-dot">
-  <img src="https://img.shields.io/badge/EXPLORE_GITHUB-7B2CFF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=050711" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-8B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/></a>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00E5FF,45:003B49,100:050510&section=footer" width="100%" />
+<img src="./assets/cyberpunk-footer.svg" width="100%" alt="Less Talk. More Builds."/>
 
 <sub>END OF TRANSMISSION · BUILT WITH CURIOSITY AND CODE</sub>
-
-**`LESS TALK. MORE BUILDS.`**
 
 </div>

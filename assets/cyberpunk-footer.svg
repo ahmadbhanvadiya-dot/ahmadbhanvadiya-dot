@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="g"><stop stop-color="#00efff"/><stop offset=".55" stop-color="#556bff"/><stop offset="1" stop-color="#c44cff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="150" rx="14" fill="#070a16"/><path d="M0 30H1200M0 120H1200" stroke="url(#g)" stroke-width="2" filter="url(#glow)"/>
+<text x="600" y="85" text-anchor="middle" fill="#fff" font-family="monospace" font-size="28" letter-spacing="8">LESS TALK. MORE BUILDS.</text>
+</svg>
