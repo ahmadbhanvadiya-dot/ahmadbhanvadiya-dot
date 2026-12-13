@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#040610"/><stop offset=".5" stop-color="#10152a"/><stop offset="1" stop-color="#071d2a"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#00f5ff"/><stop offset=".5" stop-color="#6977ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1c5270" stroke-opacity=".35"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/><rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<path d="M0 260L180 210 320 260 510 185 680 245 840 160 1010 220 1200 135" fill="none" stroke="#00eaff" stroke-opacity=".25" stroke-width="2"/>
+<g fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#glow)"><path d="M24 24H1176V316H24Z"/><path d="M42 42H1158V298H42Z" opacity=".5"/></g>
+<g font-family="monospace"><text x="76" y="82" fill="#00efff" font-size="15" letter-spacing="5">AB // DEVELOPER TERMINAL // BUILD 2026</text>
+<text x="72" y="188" fill="#fff" font-size="64" font-weight="bold" letter-spacing="1">AHMAD BHANVADIA</text>
+<text x="78" y="236" fill="#00efff" font-size="20" letter-spacing="8">LESS TALK. MORE BUILDS.</text>
+<text x="900" y="82" fill="#d78cff" font-size="13" letter-spacing="3">PROFILE STATUS</text><text x="900" y="108" fill="#9ffcff" font-size="13">BUILDING / LEARNING / SHIPPING</text>
+<text x="900" y="266" fill="#8e9bbd" font-size="12">SYSTEM ID: AB-DEV-001</text></g>
+<g fill="#00eaff"><rect x="78" y="263" width="220" height="3"/><rect x="306" y="263" width="55" height="3" opacity=".5"/><rect x="369" y="263" width="15" height="3" opacity=".25"/></g>
+<g fill="#ff4fd8" opacity=".8"><rect x="0" y="193" width="38" height="3"/><rect x="1162" y="150" width="38" height="3"/></g>
+</svg>

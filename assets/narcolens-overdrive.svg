@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060914"/><stop offset=".55" stop-color="#11162a"/><stop offset="1" stop-color="#080d1b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#00eaff"/><stop offset="1" stop-color="#a45bff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="760" height="330" rx="18" fill="url(#bg)"/><rect width="760" height="330" rx="18" fill="url(#scan)"/>
+<path d="M18 48V18H48M712 18H742V48M18 282V312H48M712 312H742V282" fill="none" stroke="#00eaff" stroke-width="3" filter="url(#glow)"/>
+<rect x="28" y="28" width="704" height="274" rx="12" fill="none" stroke="url(#edge)" stroke-opacity=".55"/>
+<text x="52" y="72" fill="#00eaff" font-family="monospace" font-size="14" letter-spacing="4">01 / FIELD TESTING SYSTEM</text>
+<text x="52" y="154" fill="#f3f7ff" font-family="monospace" font-size="48" font-weight="bold">NARCOLENS</text>
+<text x="54" y="196" fill="#b6c7e8" font-family="monospace" font-size="18">AI-assisted image analysis</text>
+<text x="54" y="226" fill="#b6c7e8" font-family="monospace" font-size="18">Tamper-evident digital verification</text>
+<g transform="translate(610 168)" fill="none" stroke="#00eaff" stroke-width="3" filter="url(#glow)">
+ <path d="M0 -75L65 -38V38L0 75L-65 38V-38Z"/><path d="M-35 0H35M0 -42V42"/><circle r="20"/>
+</g>
+<path d="M52 266H360" stroke="#00eaff" stroke-width="2"/><text x="52" y="289" fill="#00eaff" font-family="monospace" font-size="12" letter-spacing="3">RESEARCH PROTOTYPE // OPEN SYSTEM</text>
+</svg>

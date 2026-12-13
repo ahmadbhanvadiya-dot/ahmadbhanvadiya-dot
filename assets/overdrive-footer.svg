@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<defs><linearGradient id="g"><stop stop-color="#00efff"/><stop offset=".5" stop-color="#6977ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="170" rx="16" fill="#060914"/><path d="M0 26H1200M0 144H1200" stroke="url(#g)" stroke-width="2" filter="url(#glow)"/>
+<text x="600" y="88" text-anchor="middle" fill="#f7fbff" font-family="monospace" font-size="30" letter-spacing="8">END OF TRANSMISSION</text>
+<text x="600" y="119" text-anchor="middle" fill="#00eaff" font-family="monospace" font-size="13" letter-spacing="5">STAY CURIOUS // KEEP BUILDING</text>
+</svg>
