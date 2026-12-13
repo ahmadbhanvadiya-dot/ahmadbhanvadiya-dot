@@ -1,20 +1,24 @@
- <!-- Visual assets live in /assets and are generated SVGs. -->
+<!-- AHMAD BHANVADIYA | GitHub Profile README -->
+<!-- Visual assets live in /assets. -->
 
 <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">
-  <img width="100%" alt="Ahmad Bhanvadiya — Developer Universe" src="assets/header.svg" />
+  <img width="100%" alt="Ahmad Bhanvadiya — Developer" src="assets/header.svg" />
 </a>
 
-<h3 align="center">COMPUTER SCIENCE STUDENT · BUILDER · EXPLORER</h3>
+<h3 align="center">COMPUTER SCIENCE STUDENT · DEVELOPER · BUILDER</h3>
 
 <p align="center">
-  <i>Less Talk, More Builds.</i>
+  <i>Turning ideas into things that work.</i>
+  <br/>
+  <b>Less Talk, More Builds.</b>
 </p>
 
 <p align="center">
-  <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">PORTFOLIO</a> ·
-  <a href="https://github.com/ahmadbhanvadiya-dot?tab=repositories">PROJECTS</a> ·
-  <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10/">LINKEDIN</a> ·
-  <a href="mailto:ahmad.bhanvadiya@gmail.com">CONTACT</a>
+  <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">PORTFOLIO</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ahmadbhanvadiya-dot?tab=repositories">REPOSITORIES</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10/">LINKEDIN</a>
 </p>
 
 <p align="center">
@@ -24,28 +28,31 @@
 
 ---
 
-## 01 / TRANSMISSION
+### 01 / THE DEVELOPER
 
-I'm Ahmad, a Computer Science student interested in building software that solves real-world problems.
+Hey, I'm **Ahmad** — a Computer Science student who enjoys building real-world software.
 
-I enjoy turning ideas into working products — from web applications and mobile experiences to automation, AI integrations and interactive 3D environments.
+I like experimenting with ideas, learning new technologies, and turning concepts into usable products.
 
 ```ts
 const ahmad = {
   role: "Computer Science Student",
   mindset: "Learn by building",
-  currentlyBuilding: "SmartCommute AI",
   interests: [
     "Full-stack development",
     "Artificial Intelligence",
     "Automation",
-    "Interactive 3D experiences"
+    "Computer Vision",
+    "Interactive experiences"
   ],
+  currentlyExploring: "AI + Software Engineering",
   philosophy: "Less Talk, More Builds."
 };
 ```
 
-## 02 / TECHNOLOGY SYSTEMS
+---
+
+### 02 / TECH STACK
 
 <p align="center"><b>LANGUAGES</b></p>
 <p align="center">
@@ -67,31 +74,86 @@ const ahmad = {
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,cloudflare,netlify&theme=dark" />
 </p>
 
-## 03 / MISSION LOG
+---
 
-A selection of problems I've explored and products I've built.
+### 03 / SELECTED PROJECTS
 
-| Mission | Objective | Technology | Access |
-|:--|:--|:--|:--|
-| **NARCOLENS** | Digital verification of field drug-test records | Next.js · FastAPI · OpenCV · Supabase | [Explore ↗](https://narcolens.vercel.app) |
-| **SMARTCOMMUTE AI** | Smarter public transport journey planning | Next.js · Python · FastAPI · GTFS | [Explore ↗](https://smartcommute-web-three.vercel.app/) |
-| **AETHER** | An immersive 3D universe in the browser | React · Three.js · GSAP | [Explore ↗](https://ahmadbhanvadiya-dot.github.io/aether/) |
-| **VITL** | Emergency identity and medical profile system | Next.js · Supabase · Expo | [Explore ↗](https://vitl-delta.vercel.app) |
-| **FRESHLIFY** | Food inventory and expiry tracking | Flutter · Dart · SQLite | [Source ↗](https://github.com/ahmadbhanvadiya-dot/freshlifyv3) |
-| **CODE ATLAS** | AI-powered GitHub repository exploration | Next.js · AI APIs | [Explore ↗](https://code-atlas-delta.vercel.app) |
-| **FORESIGHT** | Intelligent work-request allocation | Web · AI | [Explore ↗](https://spih-133.vercel.app) |
+<p align="center">
+  <b>THINGS I'VE BUILT · PROBLEMS I'VE EXPLORED</b>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://narcolens.vercel.app">
+        <img src="assets/narcolens.svg" width="100%" alt="NarcoLens project preview" />
+      </a>
+      <h3>NARCOLENS</h3>
+      <p>Digital verification system for field drug-testing records.</p>
+      <sub>Next.js · FastAPI · OpenCV · Supabase</sub>
+      <br/><br/>
+      <a href="https://narcolens.vercel.app">LIVE DEMO ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/ahmadbhanvadiya-dot/narcolens">SOURCE ↗</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://smartcommute-web-three.vercel.app/">
+        <img src="assets/smartcommute.svg" width="100%" alt="SmartCommute AI project preview" />
+      </a>
+      <h3>SMARTCOMMUTE AI</h3>
+      <p>Intelligent public transport journey planning.</p>
+      <sub>Next.js · Python · FastAPI · GTFS</sub>
+      <br/><br/>
+      <a href="https://smartcommute-web-three.vercel.app/">LIVE DEMO ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/ahmadbhanvadiya-dot/Smartcommute-web">SOURCE ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://ahmadbhanvadiya-dot.github.io/aether/">
+        <img src="assets/aether.svg" width="100%" alt="AETHER project preview" />
+      </a>
+      <h3>AETHER</h3>
+      <p>An immersive 3D universe and exploration experience.</p>
+      <sub>React · Three.js · GSAP</sub>
+      <br/><br/>
+      <a href="https://ahmadbhanvadiya-dot.github.io/aether/">LIVE DEMO ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/ahmadbhanvadiya-dot/aether">SOURCE ↗</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://vitl-delta.vercel.app">
+        <img src="assets/vitl.svg" width="100%" alt="VITL project preview" />
+      </a>
+      <h3>VITL</h3>
+      <p>Emergency identity and medical profile system.</p>
+      <sub>Next.js · Supabase · Expo</sub>
+      <br/><br/>
+      <a href="https://vitl-delta.vercel.app">LIVE DEMO ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/ahmadbhanvadiya-dot/vitl">SOURCE ↗</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>Additional missions</b> — Open to explore</summary>
+  <summary><b>MORE PROJECTS & EXPERIMENTS</b> — Expand to explore</summary>
 
-- [Portfolio](https://portfolio-ahmadbhanvadiya.vercel.app/) — Personal developer portfolio.
-- [New-Port](https://new-portfolio.ahmadbhanvadiya.workers.dev/) — 3D portfolio experiment.
-- [The Meridian Restro](https://themeridianrestro.netlify.app/) — Restaurant website.
-- [SmartCommute AI Mobile](https://github.com/ahmadbhanvadiya-dot/SmartCommuteAI) — Mobile application source.
+  | Project | Description | Link |
+  |:--|:--|:--|
+  | **Freshlify** | Food inventory and expiry tracking | [Source ↗](https://github.com/ahmadbhanvadiya-dot/freshlifyv3) |
+  | **Code Atlas** | AI-powered GitHub repository exploration | [Demo ↗](https://code-atlas-delta.vercel.app) |
+  | **ForeSight** | Intelligent work-request allocation | [Demo ↗](https://spih-133.vercel.app) |
+  | **New-Port** | 3D portfolio experiment | [Demo ↗](https://new-portfolio.ahmadbhanvadiya.workers.dev/) |
+  | **Meridian Restro** | Restaurant website | [Demo ↗](https://themeridianrestro.netlify.app/) |
+  | **SmartCommute AI Mobile** | Mobile application source | [GitHub ↗](https://github.com/ahmadbhanvadiya-dot/SmartCommuteAI) |
 
 </details>
 
-## 04 / GITHUB TELEMETRY
+---
+
+### 04 / GITHUB ANALYTICS
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadbhanvadiya-dot&theme=tokyonight" />
@@ -110,25 +172,27 @@ A selection of problems I've explored and products I've built.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-light.svg" />
-    <img width="100%" alt="Contribution graph animation" src="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-dark.svg" />
+    <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ahmadbhanvadiya-dot/ahmadbhanvadiya-dot/output/snake-dark.svg" />
   </picture>
 </p>
 
-## 05 / CURRENT EXPLORATION
+---
 
-- Geospatial routing and public transportation systems.
+### 05 / CURRENTLY EXPLORING
+
 - AI-powered applications and automation.
+- Geospatial routing and public transportation.
 - Computer vision and image processing.
-- Real-time 3D experiences using Three.js.
+- Interactive 3D experiences with Three.js.
 - Cross-platform development with Flutter and Expo.
 
 ---
 
 <p align="center">
   <b>HAVE AN IDEA?</b>
-  <br />
+  <br/>
   Let's turn it into something real.
-  <br /><br />
+  <br/><br/>
   <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10/">
     <img src="https://img.shields.io/badge/LET'S_CONNECT-38BDAE?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
