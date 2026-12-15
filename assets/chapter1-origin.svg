@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Chapter I - The Origin">
+  <rect width="1200" height="340" fill="#050505"/>
+  <rect x="24" y="16" width="1152" height="308" fill="none" stroke="#262626" stroke-width="0.8"/>
+  <path d="M 24 44 L 24 16 L 52 16 M 1148 16 L 1176 16 L 1176 44 M 24 296 L 24 324 L 52 324 M 1148 324 L 1176 324 L 1176 296" fill="none" stroke="#7a7a7a" stroke-width="1"/>
+  <circle cx="692.5" cy="78.4" r="1.08" fill="#ffffff" fill-opacity="0.80"/>
+    <circle cx="562.5" cy="219.0" r="0.55" fill="#ffffff" fill-opacity="0.38"/>
+    <circle cx="358.9" cy="227.7" r="0.55" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="110.2" cy="78.0" r="0.46" fill="#ffffff" fill-opacity="0.71"/>
+    <circle cx="447.8" cy="161.5" r="0.63" fill="#ffffff" fill-opacity="0.63"/>
+    <circle cx="490.4" cy="82.5" r="0.70" fill="#ffffff" fill-opacity="0.43"/>
+    <circle cx="156.3" cy="267.0" r="0.88" fill="#ffffff" fill-opacity="0.65"/>
+    <circle cx="1036.0" cy="138.4" r="0.67" fill="#ffffff" fill-opacity="0.50"/>
+    <circle cx="491.2" cy="220.7" r="0.40" fill="#ffffff" fill-opacity="0.53"/>
+    <circle cx="640.0" cy="123.7" r="0.42" fill="#ffffff" fill-opacity="0.67"/>
+    <circle cx="40.8" cy="189.3" r="0.51" fill="#ffffff" fill-opacity="0.27"/>
+    <circle cx="236.2" cy="39.7" r="0.51" fill="#ffffff" fill-opacity="0.66"/>
+    <circle cx="860.2" cy="128.8" r="0.86" fill="#ffffff" fill-opacity="0.54"/>
+    <circle cx="598.2" cy="282.8" r="0.62" fill="#ffffff" fill-opacity="0.77"/>
+    <circle cx="817.8" cy="225.0" r="0.40" fill="#ffffff" fill-opacity="0.30"/>
+    <circle cx="66.5" cy="123.7" r="1.06" fill="#ffffff" fill-opacity="0.78"/>
+    <circle cx="986.0" cy="55.7" r="0.89" fill="#ffffff" fill-opacity="0.71"/>
+    <circle cx="952.6" cy="257.7" r="0.50" fill="#ffffff" fill-opacity="0.36"/>
+    <circle cx="933.5" cy="241.5" r="1.02" fill="#ffffff" fill-opacity="0.52"/>
+    <circle cx="1044.1" cy="61.8" r="1.07" fill="#ffffff" fill-opacity="0.78"/>
+    <circle cx="414.8" cy="40.3" r="0.78" fill="#ffffff" fill-opacity="0.66"/>
+    <circle cx="429.4" cy="37.2" r="0.60" fill="#ffffff" fill-opacity="0.74"/>
+    <circle cx="133.3" cy="301.2" r="0.58" fill="#ffffff" fill-opacity="0.37"/>
+    <circle cx="157.9" cy="314.3" r="1.03" fill="#ffffff" fill-opacity="0.44"/>
+    <circle cx="139.0" cy="216.0" r="1.02" fill="#ffffff" fill-opacity="0.26"/>
+    <circle cx="751.7" cy="277.0" r="0.72" fill="#ffffff" fill-opacity="0.59"/>
+    <circle cx="946.9" cy="91.6" r="0.59" fill="#ffffff" fill-opacity="0.65"/>
+    <circle cx="659.7" cy="180.6" r="0.63" fill="#ffffff" fill-opacity="0.81"/>
+    <circle cx="358.5" cy="223.7" r="1.03" fill="#ffffff" fill-opacity="0.49"/>
+    <circle cx="91.9" cy="86.1" r="0.45" fill="#ffffff" fill-opacity="0.34"/>
+    <circle cx="167.3" cy="122.7" r="0.66" fill="#ffffff" fill-opacity="0.52"/>
+    <circle cx="788.2" cy="223.0" r="0.88" fill="#ffffff" fill-opacity="0.47"/>
+    <circle cx="785.7" cy="184.9" r="0.49" fill="#ffffff" fill-opacity="0.58"/>
+    <circle cx="392.9" cy="222.8" r="0.91" fill="#ffffff" fill-opacity="0.39"/>
+    <circle cx="526.0" cy="156.5" r="0.61" fill="#ffffff" fill-opacity="0.27"/>
+    <circle cx="86.6" cy="317.8" r="0.92" fill="#ffffff" fill-opacity="0.51"/>
+    <circle cx="790.0" cy="100.7" r="0.90" fill="#ffffff" fill-opacity="0.82"/>
+    <circle cx="911.5" cy="159.5" r="1.09" fill="#ffffff" fill-opacity="0.80"/>
+    <circle cx="96.4" cy="143.5" r="0.72" fill="#ffffff" fill-opacity="0.41"/>
+    <circle cx="732.8" cy="63.0" r="0.92" fill="#ffffff" fill-opacity="0.76"/>
+    <circle cx="100.2" cy="227.6" r="0.59" fill="#ffffff" fill-opacity="0.63"/>
+    <circle cx="818.0" cy="313.0" r="0.96" fill="#ffffff" fill-opacity="0.45"/>
+    <circle cx="862.2" cy="64.0" r="0.90" fill="#ffffff" fill-opacity="0.50"/>
+    <circle cx="332.3" cy="91.6" r="0.55" fill="#ffffff" fill-opacity="0.73"/>
+    <circle cx="139.6" cy="89.7" r="0.53" fill="#ffffff" fill-opacity="0.34"/>
+
+  <!-- Left Illustrated Identity Panel with Engraved Feathers -->
+  <g opacity="0.85">
+    <path d="M74.2,188.1L73.4,192.2L83.2,192.2L82.4,188.9L80.7,186.5L79.1,185.7L76.7,185.7Z M124.7,188.1L121.5,184.9L117.4,188.1L114.9,192.2L120.7,191.4L125.5,192.2Z M68.5,184.0L67.7,187.3L69.3,191.4L71.8,192.2L71.8,188.1Z M111.7,157.2L108.4,157.2L102.7,164.5L94.6,180.0L90.5,192.2L96.2,192.2L97.0,190.6L97.8,192.2L101.1,191.4L110.9,192.2L110.1,190.6L111.7,172.6L110.9,169.4Z M101.9,191.4L102.7,189.7L104.4,191.4Z M97.8,190.6L98.7,188.9L100.3,190.6Z M101.9,187.3L102.7,185.7L104.4,187.3Z M97.8,186.5L101.1,187.3L99.5,188.9Z M102.7,181.6L102.7,179.2L105.2,180.0Z M145.1,155.5L142.6,156.3L136.1,171.8L136.1,192.2L138.6,192.2L139.4,184.0L141.0,186.5L142.6,187.3L141.0,184.9L138.6,183.2L141.0,180.8L138.6,176.7L140.2,173.4L141.0,166.9L142.6,163.7L145.9,162.9L148.3,171.0L147.5,181.6L146.7,180.0L147.5,183.2L144.3,189.7L144.3,192.2L147.5,191.4L151.6,179.2L150.0,166.1L148.3,160.4Z M142.6,159.6L144.3,158.0L145.9,159.6Z M72.6,144.1L72.6,149.8L71.0,144.9L70.1,149.0L71.8,152.3L74.2,152.3L75.0,149.8L74.2,145.8Z M128.8,103.4L127.2,104.2L124.7,108.3L122.3,109.1L120.7,114.0L122.3,138.4L121.5,140.9L122.3,142.5L120.7,148.2L122.3,148.2L124.7,140.9L126.4,138.4L132.9,117.2L132.9,109.1L131.2,107.5L130.4,104.2Z M128.8,109.9L131.2,112.4L130.4,119.7L126.4,128.6L125.5,133.5L123.9,135.2L123.1,127.8L123.9,114.8L124.7,113.2Z M85.6,75.7L84.0,76.5L83.2,78.1L84.0,87.9L83.2,89.5L86.4,96.9L86.4,99.3L89.7,105.8L96.2,114.8L97.0,118.1L100.3,121.3L100.3,122.9L106.0,131.1L109.2,140.1L107.6,136.8L107.6,130.3L106.0,127.8L106.0,122.1L104.4,117.2L104.4,113.2L100.3,90.4L95.4,82.2L89.7,76.5Z M95.4,102.6L95.4,104.2L99.5,108.3L100.3,110.7L100.3,115.6L94.6,106.7L93.8,104.2Z M87.3,79.8L91.3,83.8L96.2,92.8L97.8,101.8L97.0,105.8L95.4,103.4L95.4,100.9L92.1,100.1L89.7,97.7L88.1,94.4L87.3,90.4L85.6,87.9L84.8,81.4Z" fill="#d8d8d8" fill-rule="evenodd"/>
+  </g>
+  <g opacity="0.45">
+    <path d="M1029.3,271.3L1028.7,274.4L1036.1,274.4L1035.4,271.9L1034.2,270.1L1033.0,269.4L1031.1,269.4Z M1067.6,271.3L1065.1,268.8L1062.0,271.3L1060.2,274.4L1064.5,273.8L1068.2,274.4Z M1024.9,268.2L1024.3,270.7L1025.6,273.8L1027.4,274.4L1027.4,271.3Z M1057.7,247.8L1055.2,247.8L1050.9,253.4L1044.7,265.1L1041.6,274.4L1046.0,274.4L1046.6,273.1L1047.2,274.4L1049.7,273.8L1057.1,274.4L1056.5,273.1L1057.7,259.6L1057.1,257.1Z M1050.3,273.8L1050.9,272.5L1052.1,273.8Z M1047.2,273.1L1047.8,271.9L1049.0,273.1Z M1050.3,270.7L1050.9,269.4L1052.1,270.7Z M1047.2,270.1L1049.7,270.7L1048.4,271.9Z M1050.9,266.3L1050.9,264.5L1052.8,265.1Z M1083.0,246.6L1081.2,247.2L1076.2,258.9L1076.2,274.4L1078.1,274.4L1078.7,268.2L1079.9,270.1L1081.2,270.7L1079.9,268.8L1078.1,267.6L1079.9,265.7L1078.1,262.6L1079.3,260.2L1079.9,255.2L1081.2,252.8L1083.7,252.1L1085.5,258.3L1084.9,266.3L1084.3,265.1L1084.9,267.6L1082.4,272.5L1082.4,274.4L1084.9,273.8L1088.0,264.5L1086.7,254.6L1085.5,250.3Z M1081.2,249.7L1082.4,248.4L1083.7,249.7Z M1028.0,237.9L1028.0,242.2L1026.8,238.5L1026.2,241.6L1027.4,244.1L1029.3,244.1L1029.9,242.2L1029.3,239.2Z M1070.7,207.0L1069.4,207.6L1067.6,210.7L1065.7,211.3L1064.5,215.1L1065.7,233.6L1065.1,235.4L1065.7,236.7L1064.5,241.0L1065.7,241.0L1067.6,235.4L1068.8,233.6L1073.8,217.5L1073.8,211.3L1072.5,210.1L1071.9,207.6Z M1070.7,212.0L1072.5,213.8L1071.9,219.4L1068.8,226.2L1068.2,229.9L1067.0,231.1L1066.3,225.6L1067.0,215.7L1067.6,214.4Z M1037.9,186.0L1036.7,186.6L1036.1,187.9L1036.7,195.3L1036.1,196.5L1038.5,202.1L1038.5,203.9L1041.0,208.9L1046.0,215.7L1046.6,218.1L1049.0,220.6L1049.0,221.9L1053.4,228.0L1055.8,234.8L1054.6,232.4L1054.6,227.4L1053.4,225.6L1053.4,221.2L1052.1,217.5L1052.1,214.4L1049.0,197.1L1045.3,191.0L1041.0,186.6Z M1045.3,206.4L1045.3,207.6L1048.4,210.7L1049.0,212.6L1049.0,216.3L1044.7,209.5L1044.1,207.6Z M1039.2,189.1L1042.2,192.2L1046.0,199.0L1047.2,205.8L1046.6,208.9L1045.3,207.0L1045.3,205.2L1042.9,204.6L1041.0,202.7L1039.8,200.2L1039.2,197.1L1037.9,195.3L1037.3,190.3Z" fill="#b0b0b0" fill-rule="evenodd"/>
+  </g>
+
+  <line x1="340" y1="44" x2="340" y2="296" stroke="#242424" stroke-width="0.8"/>
+
+  <!-- Left Inscription Label -->
+  <g transform="translate(64, 215)">
+    <text x="0" y="0" fill="#888888" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10.5" letter-spacing="4">CHAPTER I · THE ORIGIN</text>
+    <text x="0" y="30" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="20" letter-spacing="3">AHMAD BHANVADIA</text>
+    <text x="0" y="54" fill="#a0a0a0" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="11" letter-spacing="1.8">LESS TALK, MORE BUILDS.</text>
+  </g>
+
+  <!-- Right Author's Inscription (Manuscript Prose) -->
+  <g transform="translate(385, 76)">
+    <text x="0" y="0" fill="#777777" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10.5" letter-spacing="4.2">AUTHOR'S INSCRIPTION · ON WAX AND AMBITION</text>
+    <line x1="0" y1="16" x2="210" y2="16" stroke="#444444" stroke-width="0.8"/>
+
+    <!-- Illuminated Drop Cap -->
+    <rect x="0" y="36" width="46" height="46" fill="#0d0d0d" stroke="#5a5a5a" stroke-width="0.9"/>
+    <text x="23" y="69" text-anchor="middle" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="30" font-weight="700">B</text>
+
+    <text x="50" y="56" fill="#e5e5e5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="16.5" letter-spacing="0.4">efore the ascent comes the discipline of the craft.</text>
+    <text x="60" y="82" fill="#c0c0c0" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="14.5">I build full-stack web platforms, mobile instruments, and applied AI</text>
+    <text x="0" y="114" fill="#c0c0c0" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="14.5">systems — choosing shipped URLs over theory. Every project begins as an</text>
+    <text x="0" y="142" fill="#c0c0c0" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="14.5">experiment in pushing past the horizon: transit networks mapped in real time,</text>
+    <text x="0" y="170" fill="#c0c0c0" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="14.5">forensic field kits digitized, emergency health records held behind a single scan.</text>
+
+    <text x="0" y="214" fill="#888888" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="12" font-style="italic">"To fashion wings is to accept the height — and the heat of the sun."</text>
+  </g>
+</svg>

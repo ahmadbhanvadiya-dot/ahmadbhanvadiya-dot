@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Chapter III - The Fall">
+  <defs>
+    <radialGradient id="fallGlow" cx="22%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#161616"/>
+      <stop offset="100%" stop-color="#040404"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#fallGlow)"/>
+  <rect x="24" y="16" width="1152" height="388" fill="none" stroke="#222222" stroke-width="0.8"/>
+  <circle cx="66.1" cy="388.1" r="0.56" fill="#ffffff" fill-opacity="0.85"/>
+    <circle cx="1109.3" cy="118.3" r="0.81" fill="#ffffff" fill-opacity="0.49"/>
+    <circle cx="497.1" cy="320.1" r="1.06" fill="#ffffff" fill-opacity="0.40"/>
+    <circle cx="650.1" cy="280.7" r="0.88" fill="#ffffff" fill-opacity="0.32"/>
+    <circle cx="475.9" cy="207.3" r="1.14" fill="#ffffff" fill-opacity="0.74"/>
+    <circle cx="799.3" cy="126.5" r="1.15" fill="#ffffff" fill-opacity="0.39"/>
+    <circle cx="415.1" cy="79.6" r="0.87" fill="#ffffff" fill-opacity="0.73"/>
+    <circle cx="830.1" cy="334.3" r="0.96" fill="#ffffff" fill-opacity="0.64"/>
+    <circle cx="316.7" cy="384.2" r="1.19" fill="#ffffff" fill-opacity="0.69"/>
+    <circle cx="1166.6" cy="355.7" r="1.10" fill="#ffffff" fill-opacity="0.70"/>
+    <circle cx="955.5" cy="282.6" r="0.50" fill="#ffffff" fill-opacity="0.75"/>
+    <circle cx="431.8" cy="264.6" r="1.12" fill="#ffffff" fill-opacity="0.55"/>
+    <circle cx="338.3" cy="230.3" r="1.10" fill="#ffffff" fill-opacity="0.75"/>
+    <circle cx="1163.0" cy="365.0" r="1.04" fill="#ffffff" fill-opacity="0.54"/>
+    <circle cx="238.3" cy="374.5" r="0.43" fill="#ffffff" fill-opacity="0.82"/>
+    <circle cx="758.8" cy="109.7" r="0.53" fill="#ffffff" fill-opacity="0.68"/>
+    <circle cx="112.4" cy="183.8" r="0.49" fill="#ffffff" fill-opacity="0.33"/>
+    <circle cx="316.6" cy="268.0" r="0.42" fill="#ffffff" fill-opacity="0.76"/>
+    <circle cx="748.4" cy="118.2" r="0.97" fill="#ffffff" fill-opacity="0.29"/>
+    <circle cx="318.9" cy="211.5" r="1.08" fill="#ffffff" fill-opacity="0.66"/>
+    <circle cx="75.3" cy="384.4" r="0.52" fill="#ffffff" fill-opacity="0.36"/>
+    <circle cx="688.7" cy="46.8" r="0.73" fill="#ffffff" fill-opacity="0.38"/>
+    <circle cx="543.7" cy="152.8" r="0.74" fill="#ffffff" fill-opacity="0.45"/>
+    <circle cx="577.0" cy="269.8" r="0.74" fill="#ffffff" fill-opacity="0.57"/>
+    <circle cx="368.2" cy="171.0" r="0.46" fill="#ffffff" fill-opacity="0.52"/>
+    <circle cx="604.8" cy="80.6" r="0.65" fill="#ffffff" fill-opacity="0.58"/>
+    <circle cx="584.0" cy="259.8" r="0.60" fill="#ffffff" fill-opacity="0.74"/>
+    <circle cx="199.7" cy="369.4" r="0.67" fill="#ffffff" fill-opacity="0.41"/>
+    <circle cx="412.9" cy="379.8" r="0.96" fill="#ffffff" fill-opacity="0.82"/>
+    <circle cx="1159.8" cy="196.4" r="1.04" fill="#ffffff" fill-opacity="0.28"/>
+    <circle cx="956.6" cy="117.3" r="0.67" fill="#ffffff" fill-opacity="0.65"/>
+    <circle cx="609.9" cy="229.7" r="0.66" fill="#ffffff" fill-opacity="0.49"/>
+    <circle cx="1078.6" cy="30.0" r="0.42" fill="#ffffff" fill-opacity="0.64"/>
+    <circle cx="124.0" cy="117.4" r="0.62" fill="#ffffff" fill-opacity="0.27"/>
+    <circle cx="474.6" cy="389.9" r="1.09" fill="#ffffff" fill-opacity="0.28"/>
+    <circle cx="1157.5" cy="362.9" r="1.09" fill="#ffffff" fill-opacity="0.36"/>
+    <circle cx="392.0" cy="81.0" r="0.99" fill="#ffffff" fill-opacity="0.68"/>
+    <circle cx="345.2" cy="384.6" r="0.98" fill="#ffffff" fill-opacity="0.68"/>
+    <circle cx="512.9" cy="345.6" r="0.84" fill="#ffffff" fill-opacity="0.72"/>
+    <circle cx="1072.1" cy="46.9" r="0.44" fill="#ffffff" fill-opacity="0.39"/>
+    <circle cx="1081.4" cy="145.0" r="0.70" fill="#ffffff" fill-opacity="0.58"/>
+    <circle cx="654.9" cy="190.8" r="1.05" fill="#ffffff" fill-opacity="0.53"/>
+    <circle cx="902.6" cy="71.6" r="1.00" fill="#ffffff" fill-opacity="0.53"/>
+    <circle cx="608.9" cy="71.3" r="1.10" fill="#ffffff" fill-opacity="0.34"/>
+    <circle cx="900.8" cy="218.2" r="0.41" fill="#ffffff" fill-opacity="0.82"/>
+    <circle cx="883.4" cy="58.5" r="0.54" fill="#ffffff" fill-opacity="0.81"/>
+    <circle cx="547.4" cy="236.3" r="0.74" fill="#ffffff" fill-opacity="0.25"/>
+    <circle cx="115.8" cy="122.4" r="0.50" fill="#ffffff" fill-opacity="0.49"/>
+    <circle cx="476.3" cy="310.0" r="0.42" fill="#ffffff" fill-opacity="0.65"/>
+    <circle cx="315.0" cy="258.1" r="0.67" fill="#ffffff" fill-opacity="0.29"/>
+    <circle cx="851.6" cy="46.1" r="1.05" fill="#ffffff" fill-opacity="0.44"/>
+    <circle cx="159.3" cy="244.6" r="0.94" fill="#ffffff" fill-opacity="0.84"/>
+    <circle cx="275.5" cy="57.0" r="1.14" fill="#ffffff" fill-opacity="0.41"/>
+    <circle cx="742.0" cy="234.9" r="1.19" fill="#ffffff" fill-opacity="0.61"/>
+    <circle cx="955.0" cy="90.6" r="1.04" fill="#ffffff" fill-opacity="0.54"/>
+
+  <!-- Large Falling Feathers Illustration (from reference) -->
+  <g id="falling-feather-plate">
+    <path d="M250.4,372.4L248.5,374.4L252.4,378.2Z M112.9,364.8L112.9,368.6L116.7,366.7Z M177.9,357.2L176.0,362.9L179.8,361.0L181.7,364.8L177.9,366.7L181.7,370.5L183.6,364.8L187.4,368.6Z M172.1,330.4L166.4,340.0L168.3,336.2L174.0,334.2Z M281.0,324.7L277.2,332.3L277.2,338.1L273.4,338.1L279.1,341.9L282.9,336.2L286.7,341.9L286.7,345.7L282.9,345.7L282.9,351.4L286.7,351.4L286.7,355.3L282.9,359.1L277.2,353.3L277.2,345.7L271.5,347.6L275.3,349.5L271.5,351.4L271.5,364.8L277.2,364.8L273.4,353.3L281.0,366.7L279.1,370.5L275.3,368.6L279.1,372.4L281.0,368.6L284.8,368.6L284.8,361.0L286.7,364.8L284.8,359.1L290.6,351.4L288.7,355.3L286.7,334.2L290.6,330.4L286.7,332.3L284.8,338.1Z M286.7,317.1L282.9,315.1L279.1,317.1Z M177.9,299.9L185.5,305.6L185.5,309.4L187.4,305.6L183.6,303.7L187.4,301.8Z M277.2,298.0L273.4,296.0L269.6,305.6L271.5,299.9Z M198.9,292.2L200.8,296.0L204.6,296.0L204.6,292.2Z M103.4,276.9L101.5,282.7L103.4,276.9L103.4,286.5L111.0,284.6L107.2,282.7Z M202.7,236.8L200.8,244.5L198.9,240.7L200.8,255.9L200.8,246.4L204.6,244.5Z M179.8,227.3L183.6,229.2L187.4,236.8L183.6,229.2Z M197.0,225.4L195.1,229.2L198.9,231.1Z M244.7,206.3L242.8,213.9L240.9,210.1L240.9,213.9L237.1,213.9L240.9,219.6L240.9,215.8L246.6,213.9Z M242.8,191.0L246.6,202.4L246.6,196.7Z M242.8,168.1L239.0,168.1L240.9,175.7Z M172.1,168.1L170.2,177.6L166.4,175.7L168.3,179.5L172.1,175.7Z M135.8,145.1L141.6,158.5L143.5,152.8L137.8,150.9Z M164.5,137.5L158.8,141.3L162.6,139.4L162.6,145.1Z M153.0,137.5L153.0,143.2L160.7,156.6L160.7,162.3L162.6,158.5L168.3,160.4L168.3,164.2L168.3,150.9L170.2,154.7L166.4,158.5L164.5,154.7L160.7,152.8L160.7,149.0L154.9,143.2Z" fill="#6e6e6e" fill-rule="evenodd" opacity="0.65"/>
+    <path d="M118.7,370.5L116.7,380.1L139.7,380.1L137.8,372.4L133.9,366.7L130.1,364.8L124.4,364.8Z M237.1,370.5L229.4,362.9L219.9,370.5L214.2,380.1L227.5,378.2L239.0,380.1Z M105.3,361.0L103.4,368.6L107.2,378.2L112.9,380.1L112.9,370.5Z M206.5,298.0L198.9,298.0L185.5,315.1L166.4,351.4L156.9,380.1L170.2,380.1L172.1,376.3L174.0,380.1L181.7,378.2L204.6,380.1L202.7,376.3L206.5,334.2L204.6,326.6Z M183.6,378.2L185.5,374.4L189.3,378.2Z M174.0,376.3L176.0,372.4L179.8,376.3Z M183.6,368.6L185.5,364.8L189.3,368.6Z M174.0,366.7L181.7,368.6L177.9,372.4Z M185.5,355.3L185.5,349.5L191.2,351.4Z M284.8,294.1L279.1,296.0L263.8,332.3L263.8,380.1L269.6,380.1L271.5,361.0L275.3,366.7L279.1,368.6L275.3,362.9L269.6,359.1L275.3,353.3L269.6,343.8L273.4,336.2L275.3,320.9L279.1,313.2L286.7,311.3L292.5,330.4L290.6,355.3L288.7,351.4L290.6,359.1L282.9,374.4L282.9,380.1L290.6,378.2L300.1,349.5L296.3,319.0L292.5,305.6Z M279.1,303.7L282.9,299.9L286.7,303.7Z M114.8,267.4L114.8,280.8L111.0,269.3L109.1,278.9L112.9,286.5L118.7,286.5L120.6,280.8L118.7,271.2Z M246.6,171.9L242.8,173.8L237.1,183.3L231.3,185.3L227.5,196.7L231.3,254.0L229.4,259.8L231.3,263.6L227.5,276.9L231.3,276.9L237.1,259.8L240.9,254.0L256.2,204.4L256.2,185.3L252.4,181.4L250.4,173.8Z M246.6,187.2L252.4,192.9L250.4,210.1L240.9,231.1L239.0,242.6L235.2,246.4L233.3,229.2L235.2,198.6L237.1,194.8Z M145.4,106.9L141.6,108.9L139.7,112.7L141.6,135.6L139.7,139.4L147.3,156.6L147.3,162.3L154.9,177.6L170.2,198.6L172.1,206.3L179.8,213.9L179.8,217.7L193.1,236.8L200.8,257.8L197.0,250.2L197.0,234.9L193.1,229.2L193.1,215.8L189.3,204.4L189.3,194.8L179.8,141.3L168.3,122.2L154.9,108.9Z M168.3,170.0L168.3,173.8L177.9,183.3L179.8,189.1L179.8,200.5L166.4,179.5L164.5,173.8Z M149.2,116.5L158.8,126.0L170.2,147.1L174.0,168.1L172.1,177.6L168.3,171.9L168.3,166.2L160.7,164.2L154.9,158.5L151.1,150.9L149.2,141.3L145.4,135.6L143.5,120.3Z" fill="#ebebeb" fill-rule="evenodd"/>
+  </g>
+
+  <!-- Dramatic Quote Dominating Negative Space -->
+  <g transform="translate(420, 130)">
+    <text x="0" y="0" fill="#777777" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10.5" letter-spacing="4.5">CHAPTER III · THE FALL</text>
+    <line x1="0" y1="18" x2="180" y2="18" stroke="#444444" stroke-width="0.8"/>
+
+    <text x="0" y="82" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="28" font-style="italic" letter-spacing="0.8">"And Icarus laughed as he fell,</text>
+    <text x="28" y="126" fill="#e2e2e2" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="28" font-style="italic" letter-spacing="0.8">for he knew to fall means</text>
+    <text x="56" y="170" fill="#cccccc" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="28" font-style="italic" letter-spacing="0.8">to once have soared."</text>
+
+    <line x1="56" y1="205" x2="420" y2="205" stroke="#2b2b2b" stroke-width="0.8"/>
+  </g>
+</svg>

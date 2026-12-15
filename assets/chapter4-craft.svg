@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Chapter IV - The Craft">
+  <rect width="1200" height="360" fill="#050505"/>
+  <rect x="24" y="14" width="1152" height="332" fill="none" stroke="#242424" stroke-width="0.8"/>
+  <circle cx="129.7" cy="149.9" r="0.40" fill="#ffffff" fill-opacity="0.31"/>
+    <circle cx="710.3" cy="126.5" r="0.64" fill="#ffffff" fill-opacity="0.31"/>
+    <circle cx="1036.0" cy="233.7" r="0.69" fill="#ffffff" fill-opacity="0.57"/>
+    <circle cx="234.2" cy="207.4" r="0.85" fill="#ffffff" fill-opacity="0.36"/>
+    <circle cx="191.1" cy="181.9" r="0.48" fill="#ffffff" fill-opacity="0.50"/>
+    <circle cx="334.5" cy="34.7" r="0.60" fill="#ffffff" fill-opacity="0.74"/>
+    <circle cx="652.4" cy="86.6" r="0.43" fill="#ffffff" fill-opacity="0.31"/>
+    <circle cx="1158.8" cy="263.8" r="0.76" fill="#ffffff" fill-opacity="0.58"/>
+    <circle cx="1000.5" cy="55.3" r="0.87" fill="#ffffff" fill-opacity="0.75"/>
+    <circle cx="367.4" cy="253.8" r="0.59" fill="#ffffff" fill-opacity="0.65"/>
+    <circle cx="317.0" cy="83.0" r="0.99" fill="#ffffff" fill-opacity="0.38"/>
+    <circle cx="303.2" cy="102.7" r="0.70" fill="#ffffff" fill-opacity="0.37"/>
+    <circle cx="78.8" cy="133.4" r="0.67" fill="#ffffff" fill-opacity="0.26"/>
+    <circle cx="1153.9" cy="56.4" r="0.71" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="933.3" cy="304.3" r="0.97" fill="#ffffff" fill-opacity="0.66"/>
+    <circle cx="658.6" cy="202.0" r="0.57" fill="#ffffff" fill-opacity="0.81"/>
+    <circle cx="563.8" cy="247.6" r="0.51" fill="#ffffff" fill-opacity="0.30"/>
+    <circle cx="658.8" cy="333.9" r="0.66" fill="#ffffff" fill-opacity="0.40"/>
+    <circle cx="495.6" cy="333.8" r="0.54" fill="#ffffff" fill-opacity="0.50"/>
+    <circle cx="821.1" cy="100.5" r="0.68" fill="#ffffff" fill-opacity="0.38"/>
+    <circle cx="960.3" cy="50.7" r="0.48" fill="#ffffff" fill-opacity="0.49"/>
+    <circle cx="896.5" cy="273.7" r="0.96" fill="#ffffff" fill-opacity="0.51"/>
+    <circle cx="155.0" cy="184.7" r="0.85" fill="#ffffff" fill-opacity="0.53"/>
+    <circle cx="804.1" cy="170.4" r="0.71" fill="#ffffff" fill-opacity="0.80"/>
+    <circle cx="473.5" cy="188.1" r="0.69" fill="#ffffff" fill-opacity="0.84"/>
+    <circle cx="1072.3" cy="136.5" r="0.67" fill="#ffffff" fill-opacity="0.47"/>
+    <circle cx="153.8" cy="155.2" r="0.76" fill="#ffffff" fill-opacity="0.47"/>
+    <circle cx="614.3" cy="68.0" r="0.94" fill="#ffffff" fill-opacity="0.67"/>
+    <circle cx="46.5" cy="117.7" r="0.82" fill="#ffffff" fill-opacity="0.78"/>
+    <circle cx="697.5" cy="44.8" r="0.72" fill="#ffffff" fill-opacity="0.27"/>
+    <circle cx="191.7" cy="99.9" r="0.78" fill="#ffffff" fill-opacity="0.45"/>
+    <circle cx="170.5" cy="176.6" r="0.84" fill="#ffffff" fill-opacity="0.40"/>
+    <circle cx="932.4" cy="21.5" r="0.70" fill="#ffffff" fill-opacity="0.26"/>
+    <circle cx="840.4" cy="92.3" r="0.94" fill="#ffffff" fill-opacity="0.74"/>
+    <circle cx="479.7" cy="25.5" r="0.48" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="581.5" cy="292.7" r="0.95" fill="#ffffff" fill-opacity="0.41"/>
+    <circle cx="806.2" cy="191.3" r="0.75" fill="#ffffff" fill-opacity="0.46"/>
+    <circle cx="514.4" cy="333.5" r="0.83" fill="#ffffff" fill-opacity="0.55"/>
+    <circle cx="494.0" cy="151.1" r="0.67" fill="#ffffff" fill-opacity="0.66"/>
+    <circle cx="738.2" cy="261.7" r="0.88" fill="#ffffff" fill-opacity="0.35"/>
+
+  <text x="64" y="54" fill="#777777" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10.5" letter-spacing="4.5">CHAPTER IV · THE CRAFT — WORKSHOP INVENTORY</text>
+  <text x="1136" y="54" text-anchor="end" fill="#555555" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10" letter-spacing="3">INSTRUMENTS OF DAEDALUS</text>
+  <line x1="64" y1="70" x2="1136" y2="70" stroke="#262626" stroke-width="0.8"/>
+
+  <!-- Row 1: 3 Instruments -->
+  <!-- 1. Languages (Quill & Calipers) -->
+  <g transform="translate(64, 96)">
+    <circle cx="22" cy="24" r="18" fill="none" stroke="#666666" stroke-width="0.9"/>
+    <path d="M 14 34 L 30 14 M 22 14 L 30 22" stroke="#ffffff" stroke-width="1.1"/>
+    <text x="54" y="18" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13" letter-spacing="3">LANGUAGES</text>
+    <text x="54" y="42" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13">Python · TypeScript · JavaScript</text>
+    <text x="54" y="62" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13">Dart · C · HTML · CSS</text>
+  </g>
+
+  <!-- 2. Frontend & 3D (Doric Pediment / Cube) -->
+  <g transform="translate(430, 96)">
+    <circle cx="22" cy="24" r="18" fill="none" stroke="#666666" stroke-width="0.9"/>
+    <polygon points="22,12 33,20 22,28 11,20" fill="none" stroke="#ffffff" stroke-width="1"/>
+    <path d="M 11 26 L 22 34 L 33 26" fill="none" stroke="#a0a0a0" stroke-width="0.9"/>
+    <text x="54" y="18" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13" letter-spacing="3">FRONTEND &amp; 3D</text>
+    <text x="54" y="42" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13">React · Next.js</text>
+    <text x="54" y="62" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13">Tailwind · Three.js</text>
+  </g>
+
+  <!-- 3. Mobile (Pocket Astrolabe) -->
+  <g transform="translate(796, 96)">
+    <circle cx="22" cy="24" r="18" fill="none" stroke="#666666" stroke-width="0.9"/>
+    <rect x="15" y="13" width="14" height="22" rx="2" fill="none" stroke="#ffffff" stroke-width="1"/>
+    <circle cx="22" cy="31" r="1.2" fill="#ffffff"/>
+    <text x="54" y="18" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13" letter-spacing="3">MOBILE</text>
+    <text x="54" y="42" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13">Flutter · Expo</text>
+  </g>
+
+  <line x1="64" y1="196" x2="1136" y2="196" stroke="#1c1c1c" stroke-width="0.8"/>
+
+  <!-- Row 2: 2 Wider Instruments -->
+  <!-- 4. Backend & Data (Columns / Vault) -->
+  <g transform="translate(64, 224)">
+    <circle cx="22" cy="24" r="18" fill="none" stroke="#666666" stroke-width="0.9"/>
+    <line x1="15" y1="16" x2="15" y2="32" stroke="#ffffff" stroke-width="1.2"/>
+    <line x1="22" y1="16" x2="22" y2="32" stroke="#ffffff" stroke-width="1.2"/>
+    <line x1="29" y1="16" x2="29" y2="32" stroke="#ffffff" stroke-width="1.2"/>
+    <line x1="12" y1="15" x2="32" y2="15" stroke="#a0a0a0" stroke-width="0.9"/>
+    <line x1="12" y1="33" x2="32" y2="33" stroke="#a0a0a0" stroke-width="0.9"/>
+    <text x="54" y="18" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13" letter-spacing="3">BACKEND &amp; DATA</text>
+    <text x="54" y="44" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13.5">Node.js · FastAPI · Supabase · PostgreSQL · SQLite</text>
+  </g>
+
+  <!-- 5. Tools & Cloud (Celestial Sphere) -->
+  <g transform="translate(610, 224)">
+    <circle cx="22" cy="24" r="18" fill="none" stroke="#666666" stroke-width="0.9"/>
+    <ellipse cx="22" cy="24" rx="18" ry="7" fill="none" stroke="#ffffff" stroke-width="0.9"/>
+    <line x1="22" y1="6" x2="22" y2="42" stroke="#a0a0a0" stroke-width="0.8"/>
+    <text x="54" y="18" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13" letter-spacing="3">TOOLS &amp; CLOUD</text>
+    <text x="54" y="44" fill="#bdbdbd" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="13.5">Git · GitHub · VS Code · Vercel · Cloudflare · Netlify</text>
+  </g>
+</svg>

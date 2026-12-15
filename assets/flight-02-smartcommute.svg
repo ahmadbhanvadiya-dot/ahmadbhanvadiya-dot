@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Flight Record 02 - SmartCommute AI">
+  <rect width="1200" height="260" fill="#050505"/>
+  <rect x="24" y="14" width="1152" height="232" fill="none" stroke="#242424" stroke-width="0.8"/>
+  <circle cx="900.8" cy="161.9" r="0.69" fill="#ffffff" fill-opacity="0.37"/>
+    <circle cx="801.4" cy="233.2" r="0.70" fill="#ffffff" fill-opacity="0.76"/>
+    <circle cx="71.1" cy="136.1" r="0.54" fill="#ffffff" fill-opacity="0.55"/>
+    <circle cx="726.8" cy="208.3" r="0.77" fill="#ffffff" fill-opacity="0.77"/>
+    <circle cx="402.5" cy="48.3" r="0.73" fill="#ffffff" fill-opacity="0.68"/>
+    <circle cx="837.1" cy="28.1" r="0.57" fill="#ffffff" fill-opacity="0.40"/>
+    <circle cx="567.6" cy="209.6" r="0.59" fill="#ffffff" fill-opacity="0.28"/>
+    <circle cx="1053.8" cy="211.2" r="0.94" fill="#ffffff" fill-opacity="0.27"/>
+    <circle cx="327.2" cy="58.9" r="1.04" fill="#ffffff" fill-opacity="0.32"/>
+    <circle cx="175.3" cy="68.5" r="0.95" fill="#ffffff" fill-opacity="0.37"/>
+    <circle cx="1151.0" cy="87.8" r="0.86" fill="#ffffff" fill-opacity="0.37"/>
+    <circle cx="362.9" cy="210.4" r="1.10" fill="#ffffff" fill-opacity="0.40"/>
+    <circle cx="428.4" cy="32.6" r="0.54" fill="#ffffff" fill-opacity="0.48"/>
+    <circle cx="624.1" cy="146.0" r="0.64" fill="#ffffff" fill-opacity="0.34"/>
+    <circle cx="663.5" cy="96.8" r="0.64" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="699.5" cy="23.3" r="1.07" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="474.5" cy="235.5" r="0.47" fill="#ffffff" fill-opacity="0.80"/>
+    <circle cx="222.5" cy="210.1" r="0.87" fill="#ffffff" fill-opacity="0.83"/>
+    <circle cx="374.6" cy="163.9" r="1.06" fill="#ffffff" fill-opacity="0.33"/>
+    <circle cx="241.0" cy="142.6" r="0.49" fill="#ffffff" fill-opacity="0.28"/>
+    <circle cx="47.7" cy="96.3" r="0.85" fill="#ffffff" fill-opacity="0.53"/>
+    <circle cx="718.7" cy="25.8" r="0.47" fill="#ffffff" fill-opacity="0.59"/>
+    <circle cx="208.8" cy="22.8" r="0.44" fill="#ffffff" fill-opacity="0.64"/>
+    <circle cx="1124.3" cy="129.2" r="0.40" fill="#ffffff" fill-opacity="0.37"/>
+  <!-- Left Record Details -->
+  <g transform="translate(64, 62)">
+    <text x="0" y="0" fill="#7a7a7a" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="10.5" letter-spacing="4">FLIGHT RECORD 02 · TRANSIT &amp; LOGISTICS CARTOGRAPHY</text>
+    <text x="0" y="48" fill="#ffffff" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="4.5">SMARTCOMMUTE AI</text>
+    <text x="0" y="84" fill="#c4c4c4" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="15">Transit route planning on real TGSRTC bus data with transfer detection and</text>
+    <text x="0" y="108" fill="#c4c4c4" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="15">journey-time analysis, paired with freight routing and logistics cost estimates.</text>
+    <text x="0" y="148" fill="#888888" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Garamond, 'Times New Roman', serif" font-size="11.5" letter-spacing="2.5">NEXT.JS  ·  TYPESCRIPT  ·  FASTAPI  ·  EXPO</text>
+  </g>
+  <line x1="860" y1="36" x2="860" y2="224" stroke="#242424" stroke-width="0.8"/>
+  <!-- Right Engraved Astrolabe / Compass Rose -->
+  <g transform="translate(1025, 130)" stroke="#d0d0d0" fill="none">
+    <circle cx="0" cy="0" r="76" stroke-width="0.9" stroke-opacity="0.65"/>
+    <ellipse cx="0" cy="0" rx="92" ry="34" transform="rotate(-24)" stroke-width="0.7" stroke-opacity="0.45"/>
+    <ellipse cx="0" cy="0" rx="92" ry="34" transform="rotate(24)" stroke-width="0.7" stroke-opacity="0.45" stroke-dasharray="3 4"/>
+    <polygon points="0,-68 10,-10 68,0 10,10 0,68 -10,10 -68,0 -10,-10" stroke-width="1" fill="#101010"/>
+    <circle cx="0" cy="0" r="6" fill="#ffffff"/>
+  </g>
+</svg>
