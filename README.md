@@ -6,7 +6,7 @@
 
 <br />
 
-<table>
+<table width="100%">
   <tr>
     <td width="32%" valign="top" align="left">
       <p><sub>I &nbsp;·&nbsp; IDENTITY</sub></p>
@@ -14,11 +14,9 @@
       <p><sub>Computer Science Student<br />Developer &nbsp;·&nbsp; Builder</sub></p>
       <p><sub><strong>LESS TALK, MORE BUILDS.</strong></sub></p>
       <p>
-        <sub>
-          <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-          <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10">LinkedIn</a> &nbsp;·&nbsp;
-          <a href="https://github.com/ahmadbhanvadiya-dot">GitHub</a>
-        </sub>
+        <a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0b0b0b?style=flat-square" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/-LinkedIn-0b0b0b?style=flat-square" alt="LinkedIn" /></a>
+        <a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/-GitHub-0b0b0b?style=flat-square" alt="GitHub" /></a>
       </p>
     </td>
     <td width="68%" valign="top" align="left">
@@ -39,7 +37,7 @@
 
 <p><sub>II &nbsp;·&nbsp; INSTRUMENTS OF CRAFT — SKILLS &amp; TECHNOLOGIES</sub></p>
 
-<table>
+<table width="100%">
   <tr>
     <td width="22%" valign="middle" align="left"><sub><strong>LANGUAGES</strong></sub></td>
     <td width="78%" valign="middle" align="left">
@@ -105,19 +103,12 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia GitHub Stats" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&hide_border=true" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=050505&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c0c0c0&sideLabels=c0c0c0&dates=888888" alt="Ahmad Bhanvadia GitHub Streak" />
+        <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=050505&hide_border=true&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c0c0c0&sideLabels=c0c0c0&dates=888888" alt="Ahmad Bhanvadia GitHub Streak" height="175" />
       </a>
     </td>
   </tr>
