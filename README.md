@@ -1,110 +1,56 @@
 <img src="./assets/icarus-hero.svg" alt="ICARUS — BUILD BEYOND THE HORIZON." width="100%" />
 
 <br />
+<br />
 
-<img src="./assets/chapter1-origin.svg" alt="Chapter I — The Origin: Ahmad Bhanvadia" width="100%" />
+<p><sub>AHMAD BHANVADIA &nbsp;·&nbsp; COMPUTER SCIENCE STUDENT | DEVELOPER | BUILDER &nbsp;·&nbsp; LESS TALK, MORE BUILDS.</sub></p>
 
-<p align="right">
+<blockquote>
+  <p><em>"One day I am gonna grow wings."</em></p>
+</blockquote>
+
+<p>Computer Science student fascinated by turning ideas into working software. I build across web, mobile and backend systems, exploring new technologies and creating things that solve real problems.</p>
+
+<p>
   <sub>
-    <a href="https://github.com/ahmadbhanvadiya-dot">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://new-portfolio.ahmadbhanvadiya.workers.dev/">Portfolio</a>
+    <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://github.com/ahmadbhanvadiya-dot">GitHub</a>
   </sub>
 </p>
 
 <br />
 
-<a href="https://narcolens.vercel.app/">
-  <img src="./assets/flight-01-narcolens.svg" alt="Flight Record 01 — NarcoLens" width="100%" />
-</a>
-<p align="right">
-  <sub>
-    <a href="https://narcolens.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahmadbhanvadiya-dot/narcolens">Source Repository</a>
-  </sub>
-</p>
+<hr />
 
 <br />
 
-<a href="https://smartcommute-web-three.vercel.app/">
-  <img src="./assets/flight-02-smartcommute.svg" alt="Flight Record 02 — SmartCommute AI" width="100%" />
-</a>
-<p align="left">
-  <sub>
-    <a href="https://smartcommute-web-three.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahmadbhanvadiya-dot/Smartcommute-web">Web Repository</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahmadbhanvadiya-dot/SmartCommuteAI">Core Repository</a>
-  </sub>
-</p>
+<p><sub>SKILLS &amp; INSTRUMENTS</sub></p>
+
+<p><sub>LANGUAGES</sub><br />Python · TypeScript · JavaScript · Dart · C · HTML · CSS</p>
+<hr />
+<p><sub>FRONTEND &amp; 3D</sub><br />React · Next.js · Tailwind CSS · Three.js</p>
+<hr />
+<p><sub>MOBILE</sub><br />Flutter · Expo · React Native</p>
+<hr />
+<p><sub>BACKEND &amp; DATA</sub><br />Node.js · FastAPI · Supabase · PostgreSQL · SQLite</p>
+<hr />
+<p><sub>TOOLS &amp; CLOUD</sub><br />Git · GitHub · VS Code · Vite · Vercel · Cloudflare · Netlify</p>
 
 <br />
 
-<a href="https://ahmadbhanvadiya-dot.github.io/aether/">
-  <img src="./assets/flight-03-aether.svg" alt="Flight Record 03 — Aether" width="100%" />
-</a>
-<p align="left">
-  <sub>
-    <a href="https://ahmadbhanvadiya-dot.github.io/aether/">Live Deployment</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahmadbhanvadiya-dot/aether">Source Repository</a>
-  </sub>
-</p>
+<hr />
 
 <br />
 
-<a href="https://vitl-delta.vercel.app/">
-  <img src="./assets/flight-04-vitl.svg" alt="Flight Record 04 — Vitl" width="100%" />
-</a>
-<p align="right">
-  <sub>
-    <a href="https://vitl-delta.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahmadbhanvadiya-dot/vitl">Source Repository</a>
-  </sub>
-</p>
-
-<br />
-
-<a href="https://github.com/ahmadbhanvadiya-dot/freshlifyv3">
-  <img src="./assets/flight-05-freshlify.svg" alt="Flight Record 05 — Freshlify" width="100%" />
-</a>
-<p align="left">
-  <sub>
-    <a href="https://github.com/ahmadbhanvadiya-dot/freshlifyv3">Source Repository</a>
-  </sub>
-</p>
-
-<br />
-
-<details>
-<summary><sub>ARCHIVE · SECONDARY FLIGHT LOGS (CODE ATLAS, FORESIGHT, NEW-PORT, MERIDIAN RESTRO)</sub></summary>
-
-<br />
-
-| Record | Designation | Live Deployment |
-| :--- | :--- | :--- |
-| **06** | **Code Atlas** | [code-atlas-delta.vercel.app](https://code-atlas-delta.vercel.app) |
-| **07** | **ForeSight** | [spih-133.vercel.app](https://spih-133.vercel.app) |
-| **08** | **New-Port** | [new-portfolio.ahmadbhanvadiya.workers.dev](https://new-portfolio.ahmadbhanvadiya.workers.dev/) |
-| **09** | **Meridian Restro** | [themeridianrestro.netlify.app](https://themeridianrestro.netlify.app/) |
-
-</details>
-
-<br />
-
-<img src="./assets/chapter3-fall.svg" alt="Chapter III — The Fall: And Icarus laughed as he fell, for he knew to fall means to once have soared." width="100%" />
-
-<br />
-
-<img src="./assets/chapter4-craft.svg" alt="Chapter IV — The Craft: Workshop Inventory" width="100%" />
-
-<br />
-
-<img src="./assets/chapter5-observatory.svg" alt="Chapter V — The Observatory: Celestial Telemetry" width="100%" />
+<p><sub>OBSERVATORY &nbsp;·&nbsp; @AHMADBHANVADIYA-DOT</sub></p>
 
 <p align="center">
   <a href="https://github.com/ahmadbhanvadiya-dot">
-    <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia GitHub Stats" height="170" />
   </a>
   <a href="https://github.com/ahmadbhanvadiya-dot">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" height="170" />
   </a>
 </p>
 
@@ -114,8 +60,10 @@
   </a>
 </p>
 
+<br />
+
 <details>
-<summary><sub>EXPAND CELESTIAL CONTRIBUTION GRAPH</sub></summary>
+<summary><sub>CONTRIBUTION GRAPH</sub></summary>
 
 <br />
 
@@ -127,4 +75,14 @@
 
 <br />
 
-<img src="./assets/chapter6-ascent.svg" alt="Chapter VI — The Ascent: STILL FALLING. STILL BUILDING. THANK YOU FOR VISITING." width="100%" />
+<hr />
+
+<br />
+
+<blockquote>
+  <p><em>"And Icarus laughed as he fell, for he knew to fall means to once have soared."</em></p>
+</blockquote>
+
+<p align="right">
+  <sub><strong>STILL FALLING. STILL BUILDING.</strong><br />THANK YOU FOR VISITING.</sub>
+</p>
