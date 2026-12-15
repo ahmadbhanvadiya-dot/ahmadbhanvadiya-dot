@@ -1,234 +1,176 @@
 <div align="center">
-
-<img src="./assets/overdrive-header.svg" width="100%" alt="Ahmad Bhanvadia — Developer Terminal"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2200&pause=650&color=00E5FF&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+COMPUTER+SCIENCE+STUDENT;%3E+FULL-STACK+%2F+AI+%2F+AUTOMATION;%3E+TURNING+IDEAS+INTO+WORKING+SOFTWARE;%3E+LEARN.+BUILD.+BREAK.+IMPROVE." alt="Animated developer terminal"/>
-
-<a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/OPEN_PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=050711"/></a>
-<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/CONNECT_LINKEDIN-8B5CFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/GITHUB_TERMINAL-151525?style=for-the-badge&logo=github&logoColor=00E5FF"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=ahmadbhanvadiya-dot&style=flat-square&color=00E5FF&label=PROFILE+SCANS"/>
-<img src="https://img.shields.io/github/followers/ahmadbhanvadiya-dot?style=flat-square&color=8B5CFF&label=NETWORK"/>
-
+  <img src="./assets/icarus-hero.svg" alt="ICARUS — BUILD BEYOND THE HORIZON." width="100%" />
 </div>
 
-<img src="./assets/mission-divider.svg" width="100%" alt=""/>
+<br />
 
 <div align="center">
-
-## `00 // SYSTEM BOOT`
-
+  <h1>AHMAD BHANVADIA</h1>
+  <p><strong>Computer Science Student &nbsp;|&nbsp; Developer &nbsp;|&nbsp; Builder</strong></p>
+  <p><sub>LESS TALK, MORE BUILDS.</sub></p>
+  <p>
+    <a href="https://github.com/ahmadbhanvadiya-dot">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://new-portfolio.ahmadbhanvadiya.workers.dev/">Portfolio</a>
+  </p>
 </div>
 
-```text
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  NEON PROTOCOL // DEVELOPER IDENTITY                       ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃  OPERATOR       AHMAD BHANVADIA                             ┃
-┃  CLASS          COMPUTER SCIENCE STUDENT                    ┃
-┃  MODE           LEARN / BUILD / EXPERIMENT                  ┃
-┃  FOCUS          FULL-STACK SOFTWARE + AI                    ┃
-┃  ACTIVE BUILD   SMARTCOMMUTE AI                              ┃
-┃  DIRECTIVE      LESS TALK. MORE BUILDS.                     ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
-> Building things that solve actual problems. I like turning ideas into working products, experimenting with unfamiliar technology, and learning by shipping.
+<br />
 
 <div align="center">
-
-[ `01 / ARSENAL` ](#01--technology-arsenal)　[ `02 / MISSIONS` ](#02--classified-project-archive)　[ `03 / TELEMETRY` ](#03--github-telemetry)　[ `04 / CONTACT` ](#04--open-a-channel)
-
+  <img src="./assets/celestial-divider.svg" alt="Celestial Divider" width="100%" />
 </div>
 
----
+<br />
 
-<div align="center">
+## I. THE CODEX — IDENTITY
 
-## `01 // TECHNOLOGY ARSENAL`
+> *"One day I am gonna grow wings."*
 
-<sub>TOOLS INSTALLED · SKILLS IN PROGRESS · ALWAYS EXPANDING</sub>
+I build practical, full-stack software across web, mobile, and AI-assisted systems—shipping real URLs over endless talk. From transit routing engines and forensic field companions to QR-backed health profiles and on-device vision apps, every build is an experiment in pushing past the horizon.
 
-**LANGUAGES**
+<br />
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,dart,c,html,css&theme=dark"/>
-
-**FRONTEND / MOBILE**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter&theme=dark"/>
-
-**BACKEND / DATA**
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,postgres,sqlite&theme=dark"/>
-
-**TOOLCHAIN**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,cloudflare,netlify&theme=dark"/>
-
-</div>
-
----
-
-<div align="center">
-
-## `02 // CLASSIFIED PROJECT ARCHIVE`
-
-<sub>FOUR ACTIVE FILES · SELECT A PROJECT TO ACCESS ITS LIVE SYSTEM OR SOURCE</sub>
-
-</div>
+## II. SELECTED WORKS — THE ARCHIVE
 
 <table>
-<tr>
-<td width="50%" align="center">
-
-### [NARCOLENS](https://narcolens.vercel.app/)
-
-<img src="./assets/narcolens-overdrive.svg" width="100%" alt="NarcoLens neon project panel"/>
-
-**FIELD TESTING / DIGITAL VERIFICATION**
-
-AI-assisted field drug testing companion with image analysis, colour-card comparison, tamper-evident records, and verification.
-
-`NEXT.JS` `FASTAPI` `OPENCV` `SUPABASE`
-
-[ACCESS LIVE SYSTEM ↗](https://narcolens.vercel.app/) · [SOURCE CODE ↗](https://github.com/ahmadbhanvadiya-dot/narcolens)
-
-</td>
-<td width="50%" align="center">
-
-### [SMARTCOMMUTE AI](https://smartcommute-web-three.vercel.app/)
-
-<img src="./assets/smartcommute-overdrive.svg" width="100%" alt="SmartCommute AI neon project panel"/>
-
-**PUBLIC TRANSPORT / ROUTE INTELLIGENCE**
-
-Transit-focused project exploring route discovery, GTFS data, and smarter public transportation.
-
-`NEXT.JS` `PYTHON` `FASTAPI` `GTFS`
-
-[ACCESS LIVE SYSTEM ↗](https://smartcommute-web-three.vercel.app/) · [SOURCE CODE ↗](https://github.com/ahmadbhanvadiya-dot/Smartcommute-web)
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### [AETHER](https://ahmadbhanvadiya-dot.github.io/aether/)
-
-<img src="./assets/aether-overdrive.svg" width="100%" alt="AETHER neon project panel"/>
-
-**3D WEB / IMMERSIVE EXPLORATION**
-
-An experimental 3D universe built around visual discovery, exploration, and interactive experiences.
-
-`REACT` `THREE.JS` `GSAP`
-
-[ENTER AETHER ↗](https://ahmadbhanvadiya-dot.github.io/aether/) · [SOURCE CODE ↗](https://github.com/ahmadbhanvadiya-dot/aether)
-
-</td>
-<td width="50%" align="center">
-
-### [VITL](https://vitl-delta.vercel.app/)
-
-<img src="./assets/vitl-overdrive.svg" width="100%" alt="VITL neon project panel"/>
-
-**EMERGENCY IDENTITY / HEALTH TECH**
-
-An emergency identity system designed to make essential information accessible when it matters.
-
-`NEXT.JS` `SUPABASE` `EXPO`
-
-[ACCESS LIVE SYSTEM ↗](https://vitl-delta.vercel.app/) · [SOURCE CODE ↗](https://github.com/ahmadbhanvadiya-dot/vitl)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · NARCOLENS</h3>
+      <p>Digital companion for field drug testing: document presumptive tests, attach imagery for analysis, and verify records.</p>
+      <p><sub>Next.js · TypeScript · Supabase · Python</sub></p>
+      <p>
+        <a href="https://narcolens.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ahmadbhanvadiya-dot/narcolens">Source</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · SMARTCOMMUTE AI</h3>
+      <p>Intelligent transit route planning on TGSRTC bus data with transfer detection, journey-time analysis, and freight logistics optimization.</p>
+      <p><sub>Next.js · TypeScript · FastAPI · Expo</sub></p>
+      <p>
+        <a href="https://smartcommute-web-three.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ahmadbhanvadiya-dot/Smartcommute-web">Web Repo</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ahmadbhanvadiya-dot/SmartCommuteAI">Core Repo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · AETHER</h3>
+      <p>Interactive web experience crafted for clean visual clarity and responsive execution.</p>
+      <p><sub>Web · GitHub Pages</sub></p>
+      <p>
+        <a href="https://ahmadbhanvadiya-dot.github.io/aether/">Live Deployment</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ahmadbhanvadiya-dot/aether">Source</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · VITL</h3>
+      <p>Digital health profile behind a QR code so critical medical details are one scan away in an emergency.</p>
+      <p><sub>Next.js · TypeScript · Supabase · Tailwind</sub></p>
+      <p>
+        <a href="https://vitl-delta.vercel.app/">Live Deployment</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ahmadbhanvadiya-dot/vitl">Source</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>05 · FRESHLIFY</h3>
+      <p>Mobile freshness and expiry tracker using barcode scanning, on-device text recognition, and local SQLite persistence.</p>
+      <p><sub>Flutter · Dart · SQLite</sub></p>
+      <p>
+        <a href="https://github.com/ahmadbhanvadiya-dot/freshlifyv3">Source Repository</a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <details>
-<summary><b>＋ DECRYPT SECONDARY PROJECT DATABASE</b></summary>
+<summary><strong>Expand Additional Plates — Code Atlas, ForeSight, New-Port &amp; Meridian Restro</strong></summary>
 
-| PROJECT | CLASSIFICATION | ACCESS |
-|:--|:--|:--|
-| Freshlify | Expiry tracking | [SOURCE ↗](https://github.com/ahmadbhanvadiya-dot/freshlifyv3) |
-| Code Atlas | Developer tool | [LIVE DEMO ↗](https://code-atlas-delta.vercel.app) |
-| ForeSight | Experiment | [LIVE DEMO ↗](https://spih-133.vercel.app) |
-| New-Port | Portfolio experiment | [LIVE DEMO ↗](https://new-portfolio.ahmadbhanvadiya.workers.dev/) |
-| Meridian Restro | Restaurant web experience | [LIVE DEMO ↗](https://themeridianrestro.netlify.app/) |
-| SmartCommute Mobile | Mobile application | [SOURCE ↗](https://github.com/ahmadbhanvadiya-dot/SmartCommuteAI) |
-| Portfolio | Personal portfolio | [LIVE DEMO ↗](https://portfolio-ahmadbhanvadiya.vercel.app/) |
+<br />
+
+| Project | Domain | Live URL |
+| :--- | :--- | :--- |
+| **Code Atlas** | Developer Tooling | [code-atlas-delta.vercel.app](https://code-atlas-delta.vercel.app) |
+| **ForeSight** | Predictive Web App | [spih-133.vercel.app](https://spih-133.vercel.app) |
+| **New-Port** | Personal Portfolio | [new-portfolio.ahmadbhanvadiya.workers.dev](https://new-portfolio.ahmadbhanvadiya.workers.dev/) |
+| **Meridian Restro** | Hospitality Web | [themeridianrestro.netlify.app](https://themeridianrestro.netlify.app/) |
 
 </details>
 
----
+<br />
 
 <div align="center">
-
-## `03 // GITHUB TELEMETRY`
-
-<sub>LIVE PROFILE METRICS · REPOSITORY LANGUAGE DATA · CONTRIBUTION ACTIVITY</sub>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadbhanvadiya-dot&theme=github_dark" alt="GitHub stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadbhanvadiya-dot&theme=github_dark" alt="Top languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=ahmadbhanvadiya-dot&theme=transparent&hide_border=true&ring=00E5FF&fire=8B5CFF&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak"/>
-
+  <img src="./assets/celestial-divider.svg" alt="Celestial Divider" width="100%" />
 </div>
+
+<br />
+
+## III. INSTRUMENTS & CRAFT — TECH STACK
+
+| Discipline | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Dart` · `C` · `HTML` · `CSS` |
+| **Frontend & 3D** | `React` · `Next.js` · `Tailwind` · `Three.js` |
+| **Mobile** | `Flutter` · `Expo` |
+| **Backend & Data** | `Node.js` · `FastAPI` · `Supabase` · `PostgreSQL` · `SQLite` |
+| **Tooling & Cloud** | `Git` · `GitHub` · `VS Code` · `Vercel` · `Cloudflare` · `Netlify` |
+
+<br />
+
+## IV. OBSERVATORY — GITHUB TELEMETRY
+
+<div align="center">
+  <a href="https://github.com/ahmadbhanvadiya-dot">
+    <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
+  </a>
+  <a href="https://github.com/ahmadbhanvadiya-dot">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" height="175" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/ahmadbhanvadiya-dot">
+    <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=050505&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c0c0c0&sideLabels=c0c0c0&dates=888888" alt="Ahmad Bhanvadia GitHub Streak" />
+  </a>
+</div>
+
+<br />
 
 <details>
-<summary><b>⌁ OPEN ACTIVITY GRAPH</b></summary>
+<summary><strong>Expand Contribution Activity Graph</strong></summary>
+
+<br />
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=070b16&color=00e5ff&line=8b5cff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+  <a href="https://github.com/ahmadbhanvadiya-dot">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=050505&color=c0c0c0&line=ffffff&point=ffffff&area=true&area_color=262626&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Contribution Graph" width="100%" />
+  </a>
 </div>
 
 </details>
 
----
+<br />
 
 <div align="center">
-
-## `04 // CURRENT OPERATIONS`
-
+  <img src="./assets/celestial-divider.svg" alt="Celestial Divider" width="100%" />
 </div>
 
-```yaml
-active_missions:
-  - Build real-world full-stack applications
-  - Explore AI-powered software systems
-  - Experiment with immersive 3D experiences
-  - Learn through hackathons and collaboration
-  - Turn ideas into useful products
-
-core_loop: "Learn -> Build -> Break -> Improve -> Repeat"
-```
-
-<details>
-<summary><b>⌘ OPEN DEVELOPER DIRECTIVE</b></summary>
-
-```text
-Curiosity is the starting point.
-Building is how I learn.
-Failure is part of the process.
-Shipping is the proof.
-
-I don't want to only study technology.
-I want to use it to make things that matter.
-```
-
-</details>
-
----
+<br />
 
 <div align="center">
+  <blockquote>
+    <p><em>"One day I am gonna grow wings."</em></p>
+    <p><em>"And Icarus laughed as he fell, for he knew to fall means to once have soared."</em></p>
+  </blockquote>
+</div>
 
-## `05 // OPEN A CHANNEL`
+<br />
 
-<a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=050711"/></a>
-<a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-8B5CFF?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<img src="./assets/overdrive-footer.svg" width="100%" alt="End of transmission"/>
-
-<sub>BUILT WITH CURIOSITY · POWERED BY COFFEE · IMPROVED BY EVERY COMMIT</sub>
-
+<div align="center">
+  <img src="./assets/icarus-footer.svg" alt="STILL FALLING. STILL BUILDING. THANK YOU FOR VISITING." width="100%" />
 </div>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Celestial Divider">
+  <rect width="1200" height="72" fill="#050505"/>
+  <line x1="40" y1="36" x2="520" y2="36" stroke="#3a3a3a" stroke-width="1"/>
+  <line x1="680" y1="36" x2="1160" y2="36" stroke="#3a3a3a" stroke-width="1"/>
+  <line x1="120" y1="31" x2="500" y2="31" stroke="#222222" stroke-width="0.6"/>
+  <line x1="700" y1="31" x2="1080" y2="31" stroke="#222222" stroke-width="0.6"/>
+  <circle cx="600" cy="36" r="18" fill="#050505" stroke="#c0c0c0" stroke-width="1.2"/>
+  <circle cx="600" cy="36" r="10" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="604" cy="34" r="9" fill="#050505"/>
+  <g transform="translate(556, 44) rotate(-55)">
+    <path d="M 0 0 Q 5 -12 1 -24 Q -4 -12 0 0 Z" fill="#c8c8c8" stroke="#111111" stroke-width="0.7"/>
+  </g>
+  <g transform="translate(644, 44) rotate(55)">
+    <path d="M 0 0 Q 5 -12 1 -24 Q -4 -12 0 0 Z" fill="#c8c8c8" stroke="#111111" stroke-width="0.7"/>
+  </g>
+  <circle cx="525" cy="36" r="2" fill="#888888"/>
+  <circle cx="675" cy="36" r="2" fill="#888888"/>
+</svg>
