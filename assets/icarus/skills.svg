@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-labelledby="t d"><title id="t">Instruments — skills and technologies</title><desc id="d">A monochrome skills inventory grouped into languages, frontend and creative web, mobile, backend and data, and tools and deployment.</desc>
+<rect width="1200" height="690" fill="#050505"/><rect x="8" y="8" width="1184" height="674" fill="none" stroke="#d4d4d4" opacity=".8"/><rect x="15" y="15" width="1170" height="660" fill="none" stroke="#777" opacity=".5"/>
+<g fill="#aaa" font-family="Georgia,serif" font-size="13" letter-spacing="5"><text x="54" y="65">THE WORKSHOP INVENTORY</text><text x="1145" y="65" text-anchor="end">PLATE III · CRAFT</text></g>
+<path d="M54 88H1146 M54 315H1146 M54 542H1146" stroke="#777" opacity=".65"/>
+<g fill="#f2f2f2" font-family="Georgia,serif"><text x="55" y="143" font-size="27" letter-spacing="3">01 / LANGUAGES</text><text x="55" y="190" font-size="19">Python</text><text x="55" y="224" font-size="19">TypeScript</text><text x="55" y="258" font-size="19">JavaScript</text><text x="55" y="292" font-size="19">Dart · C · HTML · CSS</text>
+<text x="625" y="143" font-size="27" letter-spacing="3">02 / FRONTEND & 3D</text><text x="625" y="190" font-size="19">React · Next.js</text><text x="625" y="224" font-size="19">Tailwind CSS · Three.js</text><text x="625" y="258" font-size="19">Responsive interfaces</text><text x="625" y="292" font-size="19">Interactive web experiences</text>
+<text x="55" y="370" font-size="27" letter-spacing="3">03 / MOBILE</text><text x="55" y="417" font-size="19">Flutter · Dart</text><text x="55" y="451" font-size="19">Expo · React Native</text><text x="55" y="485" font-size="19">Cross-platform applications</text>
+<text x="625" y="370" font-size="27" letter-spacing="3">04 / BACKEND & DATA</text><text x="625" y="417" font-size="19">Node.js · FastAPI</text><text x="625" y="451" font-size="19">Supabase · PostgreSQL</text><text x="625" y="485" font-size="19">SQLite · API integration</text>
+<text x="55" y="598" font-size="27" letter-spacing="3">05 / TOOLS & DEPLOYMENT</text><text x="55" y="640" font-size="19">Git · GitHub · VS Code · Vite · Vercel · Cloudflare · Netlify</text></g>
+<g stroke="#aaa" fill="none" opacity=".8"><circle cx="1120" cy="600" r="24"/><path d="M1120 566V634M1086 600H1154M1096 576L1144 624M1144 576L1096 624"/></g>
+<!-- Slow atmospheric motion: drifting feathers and a breathing engraved frame -->
+<g fill="none" stroke="#e8e8e8" stroke-width="1.2" opacity=".0">
+  <path d="M0 0 C12 -18 25 -18 34 -34 C31 -16 20 -4 0 0Z" transform="translate(1080 180)">
+    <animate attributeName="opacity" values="0;.55;.15;0" dur="9s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="1080 180;1060 300;1040 430" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="0 1080 180;32 1080 180;70 1080 180" dur="14s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 0 C12 -18 25 -18 34 -34 C31 -16 20 -4 0 0Z" transform="translate(520 520) rotate(35)">
+    <animate attributeName="opacity" values="0;.45;.1;0" dur="11s" begin="2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="520 520;550 620;580 720" dur="16s" repeatCount="indefinite"/>
+  </path>
+</g>
+<rect x="8" y="8" width="1184" height="674" fill="none" stroke="#fff" stroke-width="1.4" opacity=".08">
+  <animate attributeName="opacity" values=".08;.42;.08" dur="7s" repeatCount="indefinite"/>
+</rect>
+<path d="M55 88H1146 M54 315H1146 M54 542H1146" stroke="#eee" stroke-width="1" stroke-dasharray="28 1100" opacity=".75">
+  <animate attributeName="stroke-dashoffset" from="0" to="-1128" dur="18s" repeatCount="indefinite"/>
+</path>
+<g fill="#f4f4f4" opacity=".0">
+  <circle cx="580" cy="105" r="2"><animate attributeName="opacity" values="0;.8;0" dur="4s" repeatCount="indefinite"/><animate attributeName="cy" values="105;90;105" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1130" cy="500" r="1.8"><animate attributeName="opacity" values="0;.7;0" dur="5s" begin="1s" repeatCount="indefinite"/><animate attributeName="cy" values="500;480;500" dur="5s" begin="1s" repeatCount="indefinite"/></circle>
+  <circle cx="70" cy="600" r="1.6"><animate attributeName="opacity" values="0;.65;0" dur="6s" begin="2s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
