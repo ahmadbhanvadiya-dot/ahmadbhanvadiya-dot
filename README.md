@@ -1,132 +1,149 @@
-<img src="./assets/icarus-hero.svg" alt="ICARUS — BUILD BEYOND THE HORIZON." width="100%" />
+<div align="center">
+  <img src="./assets/icarus-hero.svg" alt="ICARUS — Build beyond the horizon." width="100%" />
+</div>
 
 <br />
 
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
+<div align="center">
+
+<sub>FOLIO I &nbsp;·&nbsp; CODEX ICARUS &nbsp;·&nbsp; MMXXVI</sub>
+
+# AHMAD BHANVADIA
+
+**COMPUTER SCIENCE STUDENT &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; BUILDER**
+
+<sub>LESS TALK. MORE BUILDS.</sub>
+
+</div>
 
 <br />
 
-<table width="100%">
+<table>
   <tr>
-    <td width="32%" valign="top" align="left">
-      <p><sub>I &nbsp;·&nbsp; IDENTITY</sub></p>
-      <h3>AHMAD BHANVADIA</h3>
-      <p><sub>Computer Science Student<br />Developer &nbsp;·&nbsp; Builder</sub></p>
-      <p><sub><strong>LESS TALK, MORE BUILDS.</strong></sub></p>
-      <p>
-        <a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0b0b0b?style=flat-square" alt="Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/-LinkedIn-0b0b0b?style=flat-square" alt="LinkedIn" /></a>
-        <a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/-GitHub-0b0b0b?style=flat-square" alt="GitHub" /></a>
-      </p>
+    <td width="50%" valign="top">
+      <sub>Ⅰ &nbsp; THE ORIGIN</sub>
+      <h3>About the builder</h3>
+      I turn ideas into working software. I build across web, mobile and backend systems, experiment with emerging technologies, and enjoy solving practical problems through code.
+      <br /><br />
+      <sub>BASED IN CURIOSITY. BUILT THROUGH ITERATION.</sub>
     </td>
-    <td width="68%" valign="top" align="left">
-      <p><sub>PROLOGUE</sub></p>
-      <blockquote>
-        <p><em>"One day I am gonna grow wings."</em></p>
-      </blockquote>
-      <p>Computer Science student fascinated by turning ideas into working software. I build across web, mobile and backend systems, exploring new technologies and creating things that solve real problems.</p>
+    <td width="50%" valign="top">
+      <sub>Ⅱ &nbsp; THE AMBITION</sub>
+      <h3><em>“One day I am gonna grow wings.”</em></h3>
+      The work is the ascent: learn, make, test, break, rebuild — and keep moving beyond the horizon.
+      <br /><br />
+      <sub>STILL LEARNING. ALWAYS BUILDING.</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <sub>
+    <a href="https://portfolio-ahmadbhanvadiya.vercel.app/">PORTFOLIO</a>
+    &nbsp; ◇ &nbsp;
+    <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10">LINKEDIN</a>
+    &nbsp; ◇ &nbsp;
+    <a href="https://github.com/ahmadbhanvadiya-dot">GITHUB</a>
+  </sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/icarus-divider.svg" width="100%" alt="" />
+</div>
+
+## Ⅲ &nbsp; THE WORKSHOP — SKILLS & INSTRUMENTS
+
+<sub>A RECORD OF THE TOOLS I USE TO TURN IDEAS INTO REALITY.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌘ &nbsp; Languages</h3>
+      <code>Python</code> &nbsp; <code>TypeScript</code> &nbsp; <code>JavaScript</code><br />
+      <code>Dart</code> &nbsp; <code>C</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◇ &nbsp; Frontend & 3D</h3>
+      <code>React</code> &nbsp; <code>Next.js</code><br />
+      <code>Tailwind CSS</code> &nbsp; <code>Three.js</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>▣ &nbsp; Mobile</h3>
+      <code>Flutter</code> &nbsp; <code>Expo</code><br />
+      <code>React Native</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌬ &nbsp; Backend & Data</h3>
+      <code>Node.js</code> &nbsp; <code>FastAPI</code><br />
+      <code>Supabase</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>✧ &nbsp; Tools & Cloud</h3>
+      <code>Git</code> &nbsp; <code>GitHub</code> &nbsp; <code>VS Code</code> &nbsp; <code>Vite</code> &nbsp; <code>Vercel</code> &nbsp; <code>Cloudflare</code> &nbsp; <code>Netlify</code>
     </td>
   </tr>
 </table>
 
 <br />
 
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
+<div align="center">
+  <img src="./assets/icarus-divider.svg" width="100%" alt="" />
+</div>
 
-<br />
+## Ⅳ &nbsp; THE OBSERVATORY — GITHUB TELEMETRY
 
-<p><sub>II &nbsp;·&nbsp; INSTRUMENTS OF CRAFT — SKILLS &amp; TECHNOLOGIES</sub></p>
+<sub>LIVE ACTIVITY FROM THE WORKSHOP. DATA PROVIDED BY GITHUB PROFILE WIDGETS.</sub>
 
-<table width="100%">
+<table>
   <tr>
-    <td width="22%" valign="middle" align="left"><sub><strong>LANGUAGES</strong></sub></td>
-    <td width="78%" valign="middle" align="left">
-      <img src="https://img.shields.io/badge/-Python-0b0b0b?style=flat-square" alt="Python" />
-      <img src="https://img.shields.io/badge/-TypeScript-0b0b0b?style=flat-square" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/-JavaScript-0b0b0b?style=flat-square" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/-Dart-0b0b0b?style=flat-square" alt="Dart" />
-      <img src="https://img.shields.io/badge/-C-0b0b0b?style=flat-square" alt="C" />
-      <img src="https://img.shields.io/badge/-HTML-0b0b0b?style=flat-square" alt="HTML" />
-      <img src="https://img.shields.io/badge/-CSS-0b0b0b?style=flat-square" alt="CSS" />
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&hide_title=true&bg_color=000000&title_color=ffffff&text_color=d0d0d0&icon_color=ffffff&border_color=555555&hide_border=false" alt="GitHub statistics" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=000000&title_color=ffffff&text_color=d0d0d0&border_color=555555&hide_border=false" alt="Most used languages" width="100%" />
     </td>
   </tr>
   <tr>
-    <td width="22%" valign="middle" align="left"><sub><strong>FRONTEND &amp; 3D</strong></sub></td>
-    <td width="78%" valign="middle" align="left">
-      <img src="https://img.shields.io/badge/-React-0b0b0b?style=flat-square" alt="React" />
-      <img src="https://img.shields.io/badge/-Next.js-0b0b0b?style=flat-square" alt="Next.js" />
-      <img src="https://img.shields.io/badge/-Tailwind%20CSS-0b0b0b?style=flat-square" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/-Three.js-0b0b0b?style=flat-square" alt="Three.js" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="middle" align="left"><sub><strong>MOBILE</strong></sub></td>
-    <td width="78%" valign="middle" align="left">
-      <img src="https://img.shields.io/badge/-Flutter-0b0b0b?style=flat-square" alt="Flutter" />
-      <img src="https://img.shields.io/badge/-Expo-0b0b0b?style=flat-square" alt="Expo" />
-      <img src="https://img.shields.io/badge/-React%20Native-0b0b0b?style=flat-square" alt="React Native" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="middle" align="left"><sub><strong>BACKEND &amp; DATA</strong></sub></td>
-    <td width="78%" valign="middle" align="left">
-      <img src="https://img.shields.io/badge/-Node.js-0b0b0b?style=flat-square" alt="Node.js" />
-      <img src="https://img.shields.io/badge/-FastAPI-0b0b0b?style=flat-square" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/-Supabase-0b0b0b?style=flat-square" alt="Supabase" />
-      <img src="https://img.shields.io/badge/-PostgreSQL-0b0b0b?style=flat-square" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/-SQLite-0b0b0b?style=flat-square" alt="SQLite" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="middle" align="left"><sub><strong>TOOLS &amp; CLOUD</strong></sub></td>
-    <td width="78%" valign="middle" align="left">
-      <img src="https://img.shields.io/badge/-Git-0b0b0b?style=flat-square" alt="Git" />
-      <img src="https://img.shields.io/badge/-GitHub-0b0b0b?style=flat-square" alt="GitHub" />
-      <img src="https://img.shields.io/badge/-VS%20Code-0b0b0b?style=flat-square" alt="VS Code" />
-      <img src="https://img.shields.io/badge/-Vite-0b0b0b?style=flat-square" alt="Vite" />
-      <img src="https://img.shields.io/badge/-Vercel-0b0b0b?style=flat-square" alt="Vercel" />
-      <img src="https://img.shields.io/badge/-Cloudflare-0b0b0b?style=flat-square" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/-Netlify-0b0b0b?style=flat-square" alt="Netlify" />
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=000000&border=555555&stroke=555555&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d0d0d0&sideLabels=d0d0d0&dates=888888" alt="GitHub contribution streak" width="85%" />
     </td>
   </tr>
 </table>
-
-<br />
-
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
-
-<br />
-
-<p><sub>III &nbsp;·&nbsp; THE OBSERVATORY — @AHMADBHANVADIYA-DOT</sub></p>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&hide_border=true" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=050505&hide_border=true&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c0c0c0&sideLabels=c0c0c0&dates=888888" alt="Ahmad Bhanvadia GitHub Streak" height="175" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br />
 
 <details>
-<summary><sub>EXPAND CELESTIAL CONTRIBUTION GRAPH</sub></summary>
-
-<br />
-
-<a href="https://github.com/ahmadbhanvadiya-dot">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=050505&color=c0c0c0&line=ffffff&point=ffffff&area=true&area_color=262626&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Contribution Graph" width="100%" />
-</a>
-
+  <summary><strong>⌁ &nbsp; OPEN THE CONTRIBUTION CHART</strong></summary>
+  <br />
+  <div align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=000000&color=d0d0d0&line=ffffff&point=ffffff&area=true&area_color=333333&border_color=555555&hide_border=false" alt="GitHub contribution activity graph" width="100%" />
+  </div>
 </details>
 
 <br />
 
-<img src="./assets/colophon-closing.svg" alt="And Icarus laughed as he fell, for he knew to fall means to once have soared. STILL FALLING. STILL BUILDING. THANK YOU FOR VISITING." width="100%" />
+<div align="center">
+  <img src="./assets/icarus-divider.svg" width="100%" alt="" />
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td align="center">
+      <sub>Ⅴ &nbsp; THE FALL — AND THE FLIGHT</sub>
+      <h2><em>“And Icarus laughed as he fell, for he knew to fall means to once have soared.”</em></h2>
+      <sub>STILL FALLING. STILL BUILDING.</sub>
+      <br />
+      <sub>THANK YOU FOR VISITING.</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <sub>AHMAD BHANVADIA &nbsp;·&nbsp; CODEX ICARUS &nbsp;·&nbsp; END OF RECORD</sub>
+</div>
