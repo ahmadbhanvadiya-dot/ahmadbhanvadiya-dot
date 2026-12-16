@@ -1,25 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Engraved Celestial Divider">
-  <circle cx="935.0" cy="13.8" r="0.63" fill="#ffffff" fill-opacity="0.70"/>
-  <circle cx="168.9" cy="17.4" r="0.87" fill="#ffffff" fill-opacity="0.59"/>
-  <circle cx="202.9" cy="21.1" r="0.83" fill="#ffffff" fill-opacity="0.72"/>
-  <circle cx="71.8" cy="29.0" r="0.58" fill="#ffffff" fill-opacity="0.70"/>
-  <circle cx="608.2" cy="26.1" r="0.59" fill="#ffffff" fill-opacity="0.43"/>
-  <circle cx="137.6" cy="24.7" r="0.85" fill="#ffffff" fill-opacity="0.36"/>
-  <circle cx="254.7" cy="7.9" r="0.60" fill="#ffffff" fill-opacity="0.56"/>
-  <circle cx="530.2" cy="22.9" r="0.51" fill="#ffffff" fill-opacity="0.71"/>
-  <circle cx="1139.9" cy="23.8" r="1.01" fill="#ffffff" fill-opacity="0.72"/>
-  <circle cx="146.3" cy="17.1" r="0.51" fill="#ffffff" fill-opacity="0.68"/>
-  <circle cx="642.5" cy="8.6" r="0.78" fill="#ffffff" fill-opacity="0.68"/>
-  <circle cx="658.3" cy="8.9" r="1.15" fill="#ffffff" fill-opacity="0.28"/>
-  <circle cx="984.3" cy="29.4" r="1.01" fill="#ffffff" fill-opacity="0.77"/>
-  <circle cx="634.7" cy="11.3" r="0.80" fill="#ffffff" fill-opacity="0.66"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Animated Engraved Celestial Divider">
+  <circle cx="935.0" cy="13.8" r="0.64" fill="#ffffff" fill-opacity="0.68"><animate attributeName="fill-opacity" values="0.31;0.68;0.31" dur="4.4s" begin="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="724.7" cy="9.5" r="0.95" fill="#ffffff" fill-opacity="0.91"><animate attributeName="fill-opacity" values="0.24;0.91;0.24" dur="2.9s" begin="3.8s" repeatCount="indefinite"/></circle>
+  <circle cx="233.4" cy="25.5" r="0.86" fill="#ffffff" fill-opacity="0.70"><animate attributeName="fill-opacity" values="0.31;0.70;0.31" dur="3.9s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="912.2" cy="18.8" r="0.61" fill="#ffffff" fill-opacity="0.67"><animate attributeName="fill-opacity" values="0.16;0.67;0.16" dur="3.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="530.2" cy="22.9" r="0.51" fill="#ffffff" fill-opacity="0.94"><animate attributeName="fill-opacity" values="0.31;0.94;0.31" dur="5.3s" begin="3.0s" repeatCount="indefinite"/></circle>
+  <circle cx="991.7" cy="8.3" r="0.82" fill="#ffffff" fill-opacity="0.88"><animate attributeName="fill-opacity" values="0.14;0.88;0.14" dur="4.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="538.1" cy="24.6" r="0.89" fill="#ffffff" fill-opacity="0.93"><animate attributeName="fill-opacity" values="0.15;0.93;0.15" dur="3.0s" begin="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1130.9" cy="24.0" r="1.21" fill="#ffffff" fill-opacity="0.72"><animate attributeName="fill-opacity" values="0.24;0.72;0.24" dur="4.4s" begin="3.0s" repeatCount="indefinite"/></circle>
+  <circle cx="900.7" cy="15.2" r="1.21" fill="#ffffff" fill-opacity="0.80"><animate attributeName="fill-opacity" values="0.13;0.80;0.13" dur="2.9s" begin="1.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1148.0" cy="8.8" r="1.24" fill="#ffffff" fill-opacity="0.86"><animate attributeName="fill-opacity" values="0.33;0.86;0.33" dur="3.0s" begin="1.9s" repeatCount="indefinite"/></circle>
+  <circle cx="815.0" cy="8.3" r="0.69" fill="#ffffff" fill-opacity="0.90"><animate attributeName="fill-opacity" values="0.14;0.90;0.14" dur="5.9s" begin="3.7s" repeatCount="indefinite"/></circle>
+  <circle cx="880.9" cy="19.8" r="0.50" fill="#ffffff" fill-opacity="0.88"><animate attributeName="fill-opacity" values="0.23;0.88;0.23" dur="5.4s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="49.2" cy="8.1" r="1.19" fill="#ffffff" fill-opacity="0.77"><animate attributeName="fill-opacity" values="0.15;0.77;0.15" dur="4.4s" begin="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="191.9" cy="12.3" r="1.07" fill="#ffffff" fill-opacity="0.70"><animate attributeName="fill-opacity" values="0.14;0.70;0.14" dur="2.9s" begin="3.8s" repeatCount="indefinite"/></circle>
+  <circle cx="301.3" cy="18.0" r="0.75" fill="#ffffff" fill-opacity="0.86"><animate attributeName="fill-opacity" values="0.35;0.86;0.35" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle>
+  <circle cx="339.9" cy="26.1" r="0.53" fill="#ffffff" fill-opacity="0.74"><animate attributeName="fill-opacity" values="0.26;0.74;0.26" dur="3.7s" begin="1.8s" repeatCount="indefinite"/></circle>
   <line x1="24" y1="18" x2="540" y2="18" stroke="#484848" stroke-width="0.8"/>
   <line x1="660" y1="18" x2="1176" y2="18" stroke="#484848" stroke-width="0.8"/>
   <line x1="160" y1="15" x2="528" y2="15" stroke="#2b2b2b" stroke-width="0.5"/>
   <line x1="672" y1="15" x2="1040" y2="15" stroke="#2b2b2b" stroke-width="0.5"/>
-  <!-- Center Celestial Diamond & Flanking Feathers -->
-  <polygon points="600,9 608,18 600,27 592,18" fill="none" stroke="#9e9e9e" stroke-width="0.9"/>
-  <circle cx="600" cy="18" r="2" fill="#ffffff"/>
-  <path d="M 568 22 Q 558 17 550 10 Q 560 14 568 22 Z" fill="#b8b8b8"/>
-  <path d="M 632 22 Q 642 17 650 10 Q 640 14 632 22 Z" fill="#b8b8b8"/>
+  <!-- Center Celestial Diamond with Subtle Pulse -->
+  <polygon points="600,9 608,18 600,27 592,18" fill="none" stroke="#9e9e9e" stroke-width="0.9">
+    <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="4s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="600" cy="18" r="2" fill="#ffffff">
+    <animate attributeName="r" values="1.6;2.4;1.6" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Gently Floating Flanking Feathers -->
+  <path d="M 568 22 Q 558 17 550 10 Q 560 14 568 22 Z" fill="#b8b8b8">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 632 22 Q 642 17 650 10 Q 640 14 632 22 Z" fill="#b8b8b8">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,1.5; 0,0" dur="5s" repeatCount="indefinite"/>
+  </path>
 </svg>
