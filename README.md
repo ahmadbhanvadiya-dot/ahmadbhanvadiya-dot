@@ -1,109 +1,92 @@
 <div align="center">
 
-<img src="assets/icarus-gemini-motion.gif" width="100%" alt="Icarus — Build Beyond the Horizon, animated monochrome banner" />
-
-<br/>
+<img src="assets/icarus-fall.gif" width="100%" alt="ICARUS — monochrome falling Icarus on a black background" />
 
 **AHMAD BHANVADIA**  
-Computer Science Student · Developer · Builder
-
+Computer Science Student · Developer · Builder  
 *Less Talk, More Builds.*
 
-[Portfolio](https://portfolio-ahmadbhanvadiya.vercel.app/) ·
-[LinkedIn](https://www.linkedin.com/in/ahmad-bhanvadia-03e10) ·
-[GitHub](https://github.com/ahmadbhanvadiya-dot)
+[Portfolio](https://portfolio-ahmadbhanvadiya.vercel.app/) &nbsp; ◆ &nbsp; [LinkedIn](https://www.linkedin.com/in/ahmad-bhanvadia-03e10) &nbsp; ◆ &nbsp; [GitHub](https://github.com/ahmadbhanvadiya-dot)
 
 </div>
 
 ---
 
-## I. THE ASCENT — A NOTE ON AMBITION
+## I. THE ASCENT — ABOUT
 
-I'm a computer science student who enjoys turning ideas into working software. I build across web, mobile and backend systems, explore automation and applied AI, and learn by making things that solve practical problems.
-
-I value curiosity, iteration, and shipping work that exists beyond the idea stage.
+I turn ideas into working software across web, mobile and backend systems. I enjoy exploring new technologies, automation and applied AI, then learning through the process of building and shipping real things.
 
 > “One day I am gonna grow wings.”
 
 ---
 
-<a id="instruments"></a>
-
 <div align="center">
 
-## II. THE INSTRUMENTS — LANGUAGES & SKILLS
+## II. THE INSTRUMENTS — TECHNICAL ARSENAL
 
-<sub>A TOOLKIT FOR TURNING IDEAS INTO WORKING SOFTWARE</sub>
+<sub>LANGUAGES · INTERFACES · SYSTEMS · TOOLS</sub>
 
 </div>
 
-<table width="100%" cellpadding="14" cellspacing="8">
+<table width="100%" cellpadding="16" cellspacing="7">
   <tr>
-    <td width="50%" valign="top" bgcolor="#FFFFFF">
-      <font color="#777777"><sub>01 / CORE</sub></font><br/>
+    <td width="33%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>01 / FOUNDATION</sub></font><br/>
       <font color="#111111"><strong>LANGUAGES</strong></font>
       <hr/>
       <font color="#111111"><strong>Python</strong> &nbsp; <strong>TypeScript</strong><br/><strong>JavaScript</strong> &nbsp; <strong>Dart</strong><br/><strong>C</strong> &nbsp; <strong>HTML</strong> &nbsp; <strong>CSS</strong></font>
     </td>
-    <td width="50%" valign="top" bgcolor="#FFFFFF">
-      <font color="#777777"><sub>02 / INTERFACE</sub></font><br/>
-      <font color="#111111"><strong>WEB & 3D</strong></font>
+    <td width="33%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>02 / EXPERIENCE</sub></font><br/>
+      <font color="#111111"><strong>WEB &amp; 3D</strong></font>
       <hr/>
       <font color="#111111"><strong>React</strong> &nbsp; <strong>Next.js</strong><br/><strong>Tailwind CSS</strong><br/><strong>Three.js</strong></font>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" bgcolor="#FFFFFF">
+    <td width="33%" valign="top" bgcolor="#FFFFFF">
       <font color="#777777"><sub>03 / MOBILE</sub></font><br/>
       <font color="#111111"><strong>APP DEVELOPMENT</strong></font>
       <hr/>
-      <font color="#111111"><strong>Flutter</strong> &nbsp; <strong>Expo</strong><br/><strong>React Native</strong></font>
-    </td>
-    <td width="50%" valign="top" bgcolor="#FFFFFF">
-      <font color="#777777"><sub>04 / SYSTEMS</sub></font><br/>
-      <font color="#111111"><strong>BACKEND & DATA</strong></font>
-      <hr/>
-      <font color="#111111"><strong>Node.js</strong> &nbsp; <strong>FastAPI</strong><br/><strong>Supabase</strong><br/><strong>PostgreSQL</strong> &nbsp; <strong>SQLite</strong></font>
+      <font color="#111111"><strong>Flutter</strong><br/><strong>Expo</strong><br/><strong>React Native</strong></font>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>04 / INFRASTRUCTURE</sub></font><br/>
+      <font color="#111111"><strong>BACKEND &amp; DATA</strong></font>
+      <hr/>
+      <font color="#111111"><strong>Node.js</strong> &nbsp; <strong>FastAPI</strong><br/><strong>Supabase</strong> &nbsp; <strong>PostgreSQL</strong><br/><strong>SQLite</strong></font>
+    </td>
     <td colspan="2" valign="top" bgcolor="#FFFFFF">
       <font color="#777777"><sub>05 / WORKSHOP</sub></font><br/>
-      <font color="#111111"><strong>DEVELOPER TOOLS & CLOUD</strong></font>
+      <font color="#111111"><strong>DEVELOPER TOOLS &amp; CLOUD</strong></font>
       <hr/>
-      <font color="#111111"><strong>Git</strong> &nbsp; <strong>GitHub</strong> &nbsp; <strong>VS Code</strong> &nbsp; <strong>Vite</strong> &nbsp; <strong>Vercel</strong> &nbsp; <strong>Cloudflare</strong> &nbsp; <strong>Netlify</strong></font>
+      <font color="#111111"><strong>Git</strong> &nbsp; <strong>GitHub</strong> &nbsp; <strong>VS Code</strong><br/><strong>Vite</strong> &nbsp; <strong>Vercel</strong> &nbsp; <strong>Cloudflare</strong> &nbsp; <strong>Netlify</strong></font>
     </td>
   </tr>
 </table>
 
-<div align="center">
-  <sub>LEARN BY BUILDING · BUILD BY EXPERIMENTING · IMPROVE BY SHIPPING</sub>
-</div>
+<div align="center"><sub>LEARN BY BUILDING &nbsp; / &nbsp; BUILD BY EXPERIMENTING &nbsp; / &nbsp; IMPROVE BY SHIPPING</sub></div>
 
 ---
 
-<a id="the-ledger"></a>
-
 <div align="center">
 
-## III. THE LEDGER — GITHUB ACTIVITY
+## III. THE FLIGHT LOG — GITHUB TELEMETRY
 
-**Code · Experiments · Consistency**
+<sub>A LIVE RECORD OF CODE, REPOSITORIES AND CONSISTENCY</sub>
 
-[Explore my repositories](https://github.com/ahmadbhanvadiya-dot?tab=repositories) &nbsp;◆&nbsp; [View contribution history](https://github.com/ahmadbhanvadiya-dot?tab=overview)
+<table width="100%"><tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=ffffff" alt="GitHub overview statistics" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9" alt="Most used programming languages" />
+</td>
+</tr></table>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&hide_title=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Most used languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=ffffff&amp;point=ffffff&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
-
-<details>
-  <summary><strong>OPEN THE CONTRIBUTION RECORD</strong></summary>
-  <br/>
-  <div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadbhanvadiya-dot&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
-  </div>
-</details>
 
 ---
 
