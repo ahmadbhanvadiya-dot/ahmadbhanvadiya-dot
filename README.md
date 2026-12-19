@@ -1,149 +1,118 @@
-<img src="./assets/icarus-hero.svg" alt="ICARUS — BUILD BEYOND THE HORIZON." width="100%" />
+<div align="center">
 
-<br />
+<img src="assets/icarus-gemini-motion.gif" width="100%" alt="Icarus — Build Beyond the Horizon, animated monochrome banner" />
 
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
+<br/>
 
-<br />
+**AHMAD BHANVADIA**  
+Computer Science Student · Developer · Builder
 
-<table>
+*Less Talk, More Builds.*
+
+[Portfolio](https://portfolio-ahmadbhanvadiya.vercel.app/) ·
+[LinkedIn](https://www.linkedin.com/in/ahmad-bhanvadia-03e10) ·
+[GitHub](https://github.com/ahmadbhanvadiya-dot)
+
+</div>
+
+---
+
+## I. THE ASCENT — A NOTE ON AMBITION
+
+I'm a computer science student who enjoys turning ideas into working software. I build across web, mobile and backend systems, explore automation and applied AI, and learn by making things that solve practical problems.
+
+I value curiosity, iteration, and shipping work that exists beyond the idea stage.
+
+> “One day I am gonna grow wings.”
+
+---
+
+<a id="instruments"></a>
+
+<div align="center">
+
+## II. THE INSTRUMENTS — LANGUAGES & SKILLS
+
+<sub>A TOOLKIT FOR TURNING IDEAS INTO WORKING SOFTWARE</sub>
+
+</div>
+
+<table width="100%" cellpadding="14" cellspacing="8">
   <tr>
-    <td width="32%" valign="top" align="left">
-      <p><sub>I &nbsp;·&nbsp; IDENTITY</sub></p>
-      <h3>AHMAD BHANVADIA</h3>
-      <p><sub>Computer Science Student<br />Developer &nbsp;·&nbsp; Builder</sub></p>
-      <p><sub><strong>LESS TALK, MORE BUILDS.</strong></sub></p>
-      <p>
-        <a href="https://portfolio-ahmadbhanvadiya.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0b0b0b?style=flat-square" alt="Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/ahmad-bhanvadia-03e10"><img src="https://img.shields.io/badge/-LinkedIn-0b0b0b?style=flat-square" alt="LinkedIn" /></a>
-        <a href="https://github.com/ahmadbhanvadiya-dot"><img src="https://img.shields.io/badge/-GitHub-0b0b0b?style=flat-square" alt="GitHub" /></a>
-      </p>
+    <td width="50%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>01 / CORE</sub></font><br/>
+      <font color="#111111"><strong>LANGUAGES</strong></font>
+      <hr/>
+      <font color="#111111"><strong>Python</strong> &nbsp; <strong>TypeScript</strong><br/><strong>JavaScript</strong> &nbsp; <strong>Dart</strong><br/><strong>C</strong> &nbsp; <strong>HTML</strong> &nbsp; <strong>CSS</strong></font>
     </td>
-    <td width="68%" valign="top" align="left">
-      <p><sub>PROLOGUE</sub></p>
-      <blockquote>
-        <p><em>"One day I am gonna grow wings."</em></p>
-      </blockquote>
-      <p>Computer Science student fascinated by turning ideas into working software. I build across web, mobile and backend systems, exploring new technologies and creating things that solve real problems.</p>
+    <td width="50%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>02 / INTERFACE</sub></font><br/>
+      <font color="#111111"><strong>WEB & 3D</strong></font>
+      <hr/>
+      <font color="#111111"><strong>React</strong> &nbsp; <strong>Next.js</strong><br/><strong>Tailwind CSS</strong><br/><strong>Three.js</strong></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>03 / MOBILE</sub></font><br/>
+      <font color="#111111"><strong>APP DEVELOPMENT</strong></font>
+      <hr/>
+      <font color="#111111"><strong>Flutter</strong> &nbsp; <strong>Expo</strong><br/><strong>React Native</strong></font>
+    </td>
+    <td width="50%" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>04 / SYSTEMS</sub></font><br/>
+      <font color="#111111"><strong>BACKEND & DATA</strong></font>
+      <hr/>
+      <font color="#111111"><strong>Node.js</strong> &nbsp; <strong>FastAPI</strong><br/><strong>Supabase</strong><br/><strong>PostgreSQL</strong> &nbsp; <strong>SQLite</strong></font>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top" bgcolor="#FFFFFF">
+      <font color="#777777"><sub>05 / WORKSHOP</sub></font><br/>
+      <font color="#111111"><strong>DEVELOPER TOOLS & CLOUD</strong></font>
+      <hr/>
+      <font color="#111111"><strong>Git</strong> &nbsp; <strong>GitHub</strong> &nbsp; <strong>VS Code</strong> &nbsp; <strong>Vite</strong> &nbsp; <strong>Vercel</strong> &nbsp; <strong>Cloudflare</strong> &nbsp; <strong>Netlify</strong></font>
     </td>
   </tr>
 </table>
 
-<br />
+<div align="center">
+  <sub>LEARN BY BUILDING · BUILD BY EXPERIMENTING · IMPROVE BY SHIPPING</sub>
+</div>
 
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
+---
 
-<br />
+<a id="the-ledger"></a>
 
-<p><sub>II &nbsp;·&nbsp; INSTRUMENTS OF CRAFT — SKILLS &amp; TECHNOLOGIES</sub></p>
+<div align="center">
 
-<p>
-  <sub><strong>LANGUAGES</strong></sub><br />
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/-Python-0b0b0b?style=flat-square" alt="Python" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/-TypeScript-0b0b0b?style=flat-square" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/-JavaScript-0b0b0b?style=flat-square" alt="JavaScript" /></a>
-  <a href="https://dart.dev/"><img src="https://img.shields.io/badge/-Dart-0b0b0b?style=flat-square" alt="Dart" /></a>
-  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/-C-0b0b0b?style=flat-square" alt="C" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/-HTML-0b0b0b?style=flat-square" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/-CSS-0b0b0b?style=flat-square" alt="CSS" /></a>
-</p>
+## III. THE LEDGER — GITHUB ACTIVITY
 
-<p>
-  <sub><strong>FRONTEND &amp; 3D</strong></sub><br />
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/-React-0b0b0b?style=flat-square" alt="React" /></a>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/-Next.js-0b0b0b?style=flat-square" alt="Next.js" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/-Tailwind%20CSS-0b0b0b?style=flat-square" alt="Tailwind CSS" /></a>
-  <a href="https://threejs.org/"><img src="https://img.shields.io/badge/-Three.js-0b0b0b?style=flat-square" alt="Three.js" /></a>
-</p>
+**Code · Experiments · Consistency**
 
-<p>
-  <sub><strong>MOBILE</strong></sub><br />
-  <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/-Flutter-0b0b0b?style=flat-square" alt="Flutter" /></a>
-  <a href="https://expo.dev/"><img src="https://img.shields.io/badge/-Expo-0b0b0b?style=flat-square" alt="Expo" /></a>
-  <a href="https://reactnative.dev/"><img src="https://img.shields.io/badge/-React%20Native-0b0b0b?style=flat-square" alt="React Native" /></a>
-</p>
+[Explore my repositories](https://github.com/ahmadbhanvadiya-dot?tab=repositories) &nbsp;◆&nbsp; [View contribution history](https://github.com/ahmadbhanvadiya-dot?tab=overview)
 
-<p>
-  <sub><strong>BACKEND &amp; DATA</strong></sub><br />
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/-Node.js-0b0b0b?style=flat-square" alt="Node.js" /></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/-FastAPI-0b0b0b?style=flat-square" alt="FastAPI" /></a>
-  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/-Supabase-0b0b0b?style=flat-square" alt="Supabase" /></a>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/-PostgreSQL-0b0b0b?style=flat-square" alt="PostgreSQL" /></a>
-  <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/-SQLite-0b0b0b?style=flat-square" alt="SQLite" /></a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&hide_title=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Most used languages" />
 
-<p>
-  <sub><strong>TOOLS &amp; CLOUD</strong></sub><br />
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/-Git-0b0b0b?style=flat-square" alt="Git" /></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/-GitHub-0b0b0b?style=flat-square" alt="GitHub" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/-VS%20Code-0b0b0b?style=flat-square" alt="VS Code" /></a>
-  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/-Vite-0b0b0b?style=flat-square" alt="Vite" /></a>
-  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/-Vercel-0b0b0b?style=flat-square" alt="Vercel" /></a>
-  <a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/-Cloudflare-0b0b0b?style=flat-square" alt="Cloudflare" /></a>
-  <a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/-Netlify-0b0b0b?style=flat-square" alt="Netlify" /></a>
-</p>
+</div>
 
 <details>
-<summary><sub>WORKSHOP NOTES — HOW THESE INSTRUMENTS PAIR TOGETHER</sub></summary>
-
-<br />
-
-| Layer | Primary Pairing | Focus |
-| :--- | :--- | :--- |
-| **Web &amp; 3D** | `Next.js` · `TypeScript` · `Tailwind CSS` · `Three.js` | Fast, interactive interfaces &amp; spatial web |
-| **Mobile** | `Flutter` · `Dart` · `Expo` · `React Native` | Cross-platform apps &amp; on-device tooling |
-| **APIs &amp; Data** | `Python` · `FastAPI` · `Node.js` · `Supabase` · `PostgreSQL` | Real-time backends &amp; structured storage |
-| **Edge &amp; Ops** | `Vercel` · `Cloudflare` · `Netlify` · `Vite` | Zero-friction shipping &amp; global edge delivery |
-
+  <summary><strong>OPEN THE CONTRIBUTION RECORD</strong></summary>
+  <br/>
+  <div align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadbhanvadiya-dot&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+  </div>
 </details>
 
-<br />
+---
 
-<img src="./assets/ornament-divider.svg" alt="Engraved Celestial Divider" width="100%" />
+<div align="center">
 
-<br />
+*“And Icarus laughed as he fell, for he knew to fall means to once have soared.”*
 
-<p><sub>III &nbsp;·&nbsp; THE OBSERVATORY — @AHMADBHANVADIYA-DOT</sub></p>
+**STILL FALLING. STILL BUILDING.**
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&hide_border=true" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://streak-stats.demolab.com/?user=ahmadbhanvadiya-dot&background=050505&hide_border=true&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c0c0c0&sideLabels=c0c0c0&dates=888888" alt="Ahmad Bhanvadia GitHub Streak" height="175" />
-      </a>
-    </td>
-  </tr>
-</table>
+<sub>THANK YOU FOR VISITING.</sub>
 
-<details>
-<summary><sub>EXPAND CELESTIAL CONTRIBUTION GRAPH</sub></summary>
-
-<br />
-
-<a href="https://github.com/ahmadbhanvadiya-dot">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadbhanvadiya-dot&bg_color=050505&color=c0c0c0&line=ffffff&point=ffffff&area=true&area_color=262626&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Contribution Graph" width="100%" />
-</a>
-
-</details>
-
-<details>
-<summary><sub>EXPAND LANGUAGE TELEMETRY</sub></summary>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/ahmadbhanvadiya-dot">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" />
-  </a>
-</p>
-
-</details>
-
-<br />
-
-<img src="./assets/colophon-closing.svg" alt="And Icarus laughed as he fell, for he knew to fall means to once have soared. STILL FALLING. STILL BUILDING. THANK YOU FOR VISITING." width="100%" />
+</div>
