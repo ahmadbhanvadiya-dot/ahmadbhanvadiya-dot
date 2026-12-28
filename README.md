@@ -109,7 +109,7 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/ahmadbhanvadiya-dot">
-        <img src="https://github-readme-stats.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&hide_border=true" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
+        <img src="https://github-stats-extended.vercel.app/api?username=ahmadbhanvadiya-dot&show_icons=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&icon_color=ffffff&hide_border=true" alt="Ahmad Bhanvadia GitHub Stats" height="175" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
@@ -138,7 +138,7 @@
 
 <p align="center">
   <a href="https://github.com/ahmadbhanvadiya-dot">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ahmadbhanvadiya-dot&layout=compact&hide_progress=true&bg_color=050505&title_color=ffffff&text_color=c0c0c0&border_color=262626&hide_border=false" alt="Ahmad Bhanvadia Top Languages" />
   </a>
 </p>
 
