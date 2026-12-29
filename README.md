@@ -21,9 +21,6 @@
     </td>
     <td width="68%" valign="top" align="left">
       <p><sub>PROLOGUE</sub></p>
-      <blockquote>
-        <p><em>"One day I am gonna grow wings."</em></p>
-      </blockquote>
       <p>Computer Science student fascinated by turning ideas into working software. I build across web, mobile and backend systems, exploring new technologies and creating things that solve real problems.</p>
     </td>
   </tr>
